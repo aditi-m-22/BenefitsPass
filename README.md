@@ -1,20 +1,35 @@
 # BenefitsPass
 c0mpiled-15 Sanfransokyo Hackathon
 flowchart TD
+
     A["💡 User Software Idea"] --> B["Flask Backend"]
+    
     B --> C["OpenAI API"]
+    
     C --> D["Requirement Analysis & Planning"]
+    
     D --> E["AI Code Generation"]
+    
     E --> F["Python File Management"]
+    
     F --> G["Application Execution"]
+    
     G --> H["Playwright Testing"]
+    
     H --> I{"Tests Passed?"}
+    
     I -->|No| J["Error Capture & Analysis"]
+    
     J --> K["AI-Assisted Correction"]
+    
     K --> G
+    
     I -->|Yes| L["✅ Final Application"]
+    
     J --> M["📊 Error & Execution Reports"]
+    
     H --> M
+    
     L --> M
     ------------------------Simple AI Software Factory-----------------------
 From a Natural Language Idea to a Working Application — Automatically.
