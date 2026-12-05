@@ -1,0 +1,261 @@
+event_id,subject_id,timestamp_local,timezone,source_type,location_name,location_category,latitude_demo,longitude_demo,estimated_accuracy_m,match_confidence,device_token,camera_or_sensor_id,event_status,evidence_reference,is_synthetic
+LOC-00203,SYNTH-USER-001,2026-10-01 09:22:00,Asia/Tokyo,phone_gps,Demo Shopping Street,retail,35.671898,139.764179,23,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,recorded,DEMO-LOC-EVID-00203,True
+LOC-00227,SYNTH-USER-001,2026-10-02 00:24:00,Asia/Tokyo,cctv_face_match_demo,Demo Library,public_facility,35.695191,139.719412,39,0.79,,SENSOR-DEMO-19,processed,DEMO-LOC-EVID-00227,True
+LOC-00223,SYNTH-USER-001,2026-10-02 09:50:00,Asia/Tokyo,cctv_face_match_demo,Demo Shopping Street,retail,35.672592,139.766261,37,0.96,,SENSOR-DEMO-28,recorded,DEMO-LOC-EVID-00223,True
+LOC-00037,SYNTH-USER-001,2026-10-02 18:28:00,Asia/Tokyo,real_time_location_share,Demo Library,public_facility,35.694534,139.720699,8,,TEST-DEVICE-7F3A,SENSOR-DEMO-25,low_confidence,DEMO-LOC-EVID-00037,True
+LOC-00079,SYNTH-USER-001,2026-10-02 19:20:00,Asia/Tokyo,phone_gps,Demo Library,public_facility,35.693829,139.71975,18,,TEST-DEVICE-7F3A,SENSOR-DEMO-26,low_confidence,DEMO-LOC-EVID-00079,True
+LOC-00246,SYNTH-USER-001,2026-10-03 01:39:00,Asia/Tokyo,real_time_location_share,Demo Apartment Block,residential,35.664577,139.730134,20,,TEST-DEVICE-7F3A,SENSOR-DEMO-12,low_confidence,DEMO-LOC-EVID-00246,True
+LOC-00241,SYNTH-USER-001,2026-10-03 06:37:00,Asia/Tokyo,cctv_face_match_demo,Demo University Gate,campus,35.700538,139.715928,34,0.95,,SENSOR-DEMO-27,processed,DEMO-LOC-EVID-00241,True
+LOC-00210,SYNTH-USER-001,2026-10-03 17:35:00,Asia/Tokyo,cctv_face_match_demo,Demo Riverside Park,park,35.690321,139.709066,44,0.73,,SENSOR-DEMO-02,recorded,DEMO-LOC-EVID-00210,True
+LOC-00162,SYNTH-USER-001,2026-10-03 17:47:00,Asia/Tokyo,building_access_log,Demo Clinic,healthcare,35.674129,139.750893,4,,,SENSOR-DEMO-27,processed,DEMO-LOC-EVID-00162,True
+LOC-00082,SYNTH-USER-001,2026-10-04 03:58:00,Asia/Tokyo,cctv_face_match_demo,Demo University Gate,campus,35.699923,139.714756,45,0.88,,SENSOR-DEMO-14,low_confidence,DEMO-LOC-EVID-00082,True
+LOC-00141,SYNTH-USER-001,2026-10-04 04:12:00,Asia/Tokyo,phone_gps,Demo University Gate,campus,35.699732,139.714928,9,,TEST-DEVICE-7F3A,SENSOR-DEMO-23,recorded,DEMO-LOC-EVID-00141,True
+LOC-00111,SYNTH-USER-001,2026-10-04 04:19:00,Asia/Tokyo,phone_gps,Demo Riverside Park,park,35.690807,139.710797,22,,TEST-DEVICE-7F3A,SENSOR-DEMO-12,processed,DEMO-LOC-EVID-00111,True
+LOC-00143,SYNTH-USER-001,2026-10-05 03:57:00,Asia/Tokyo,cctv_face_match_demo,Demo Shopping Street,retail,35.674104,139.766163,47,0.72,,SENSOR-DEMO-30,recorded,DEMO-LOC-EVID-00143,True
+LOC-00238,SYNTH-USER-001,2026-10-05 17:56:00,Asia/Tokyo,phone_gps,Demo Riverside Park,park,35.691472,139.708593,21,,TEST-DEVICE-7F3A,SENSOR-DEMO-28,processed,DEMO-LOC-EVID-00238,True
+LOC-00081,SYNTH-USER-001,2026-10-05 23:11:00,Asia/Tokyo,cctv_face_match_demo,Demo Clinic,healthcare,35.675387,139.750359,44,0.67,,SENSOR-DEMO-22,recorded,DEMO-LOC-EVID-00081,True
+LOC-00047,SYNTH-USER-001,2026-10-06 12:18:00,Asia/Tokyo,phone_wifi_positioning,Demo University Gate,campus,35.699819,139.715039,57,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,recorded,DEMO-LOC-EVID-00047,True
+LOC-00248,SYNTH-USER-001,2026-10-06 14:59:00,Asia/Tokyo,phone_gps,Demo Clinic,healthcare,35.675801,139.751499,14,,TEST-DEVICE-7F3A,SENSOR-DEMO-04,recorded,DEMO-LOC-EVID-00248,True
+LOC-00094,SYNTH-USER-001,2026-10-06 16:14:00,Asia/Tokyo,phone_wifi_positioning,Demo University Gate,campus,35.699297,139.715716,53,,TEST-DEVICE-7F3A,SENSOR-DEMO-30,recorded,DEMO-LOC-EVID-00094,True
+LOC-00240,SYNTH-USER-001,2026-10-06 21:43:00,Asia/Tokyo,cctv_face_match_demo,Demo Shopping Street,retail,35.673971,139.764617,34,0.84,,SENSOR-DEMO-09,recorded,DEMO-LOC-EVID-00240,True
+LOC-00057,SYNTH-USER-001,2026-10-07 06:37:00,Asia/Tokyo,phone_gps,Demo Riverside Park,park,35.690651,139.709936,22,,TEST-DEVICE-7F3A,SENSOR-DEMO-25,processed,DEMO-LOC-EVID-00057,True
+LOC-00226,SYNTH-USER-001,2026-10-07 13:34:00,Asia/Tokyo,real_time_location_share,Demo Clinic,healthcare,35.675821,139.749432,7,,TEST-DEVICE-7F3A,SENSOR-DEMO-18,processed,DEMO-LOC-EVID-00226,True
+LOC-00066,SYNTH-USER-001,2026-10-07 22:24:00,Asia/Tokyo,cctv_face_match_demo,Demo Central Station,transit_hub,35.680947,139.766993,42,0.84,,SENSOR-DEMO-11,low_confidence,DEMO-LOC-EVID-00066,True
+LOC-00164,SYNTH-USER-001,2026-10-08 00:34:00,Asia/Tokyo,building_access_log,Demo Clinic,healthcare,35.674938,139.749702,18,,,SENSOR-DEMO-30,low_confidence,DEMO-LOC-EVID-00164,True
+LOC-00195,SYNTH-USER-001,2026-10-08 03:58:00,Asia/Tokyo,phone_gps,Demo University Gate,campus,35.700849,139.715584,20,,TEST-DEVICE-7F3A,SENSOR-DEMO-15,processed,DEMO-LOC-EVID-00195,True
+LOC-00045,SYNTH-USER-001,2026-10-08 13:54:00,Asia/Tokyo,phone_wifi_positioning,Demo Library,public_facility,35.694419,139.720308,65,,TEST-DEVICE-7F3A,SENSOR-DEMO-06,low_confidence,DEMO-LOC-EVID-00045,True
+LOC-00142,SYNTH-USER-001,2026-10-08 19:37:00,Asia/Tokyo,real_time_location_share,Demo Clinic,healthcare,35.675435,139.749494,8,,TEST-DEVICE-7F3A,SENSOR-DEMO-29,low_confidence,DEMO-LOC-EVID-00142,True
+LOC-00154,SYNTH-USER-001,2026-10-09 00:01:00,Asia/Tokyo,real_time_location_share,Demo Bus Terminal,transit_hub,35.683435,139.755216,10,,TEST-DEVICE-7F3A,SENSOR-DEMO-22,processed,DEMO-LOC-EVID-00154,True
+LOC-00232,SYNTH-USER-001,2026-10-09 00:28:00,Asia/Tokyo,phone_gps,Demo University Gate,campus,35.700512,139.714683,27,,TEST-DEVICE-7F3A,SENSOR-DEMO-19,recorded,DEMO-LOC-EVID-00232,True
+LOC-00152,SYNTH-USER-001,2026-10-09 05:42:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.689671,139.700637,12,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,recorded,DEMO-LOC-EVID-00152,True
+LOC-00071,SYNTH-USER-001,2026-10-09 11:42:00,Asia/Tokyo,phone_gps,Demo Apartment Block,residential,35.6664,139.729145,20,,TEST-DEVICE-7F3A,SENSOR-DEMO-02,recorded,DEMO-LOC-EVID-00071,True
+LOC-00125,SYNTH-USER-001,2026-10-09 16:59:00,Asia/Tokyo,phone_wifi_positioning,Demo Bus Terminal,transit_hub,35.681071,139.754305,53,,TEST-DEVICE-7F3A,SENSOR-DEMO-28,recorded,DEMO-LOC-EVID-00125,True
+LOC-00030,SYNTH-USER-001,2026-10-10 07:27:00,Asia/Tokyo,real_time_location_share,Demo Library,public_facility,35.693913,139.719361,20,,TEST-DEVICE-7F3A,SENSOR-DEMO-23,recorded,DEMO-LOC-EVID-00030,True
+LOC-00073,SYNTH-USER-001,2026-10-11 01:49:00,Asia/Tokyo,cctv_face_match_demo,Demo Apartment Block,residential,35.664293,139.729597,44,0.76,,SENSOR-DEMO-13,recorded,DEMO-LOC-EVID-00073,True
+LOC-00235,SYNTH-USER-001,2026-10-11 05:03:00,Asia/Tokyo,cctv_face_match_demo,Demo Ward Office North,government,35.689349,139.700042,35,0.82,,SENSOR-DEMO-25,recorded,DEMO-LOC-EVID-00235,True
+LOC-00166,SYNTH-USER-001,2026-10-11 05:55:00,Asia/Tokyo,phone_wifi_positioning,Demo Shopping Street,retail,35.672565,139.765441,53,,TEST-DEVICE-7F3A,SENSOR-DEMO-19,low_confidence,DEMO-LOC-EVID-00166,True
+LOC-00007,SYNTH-USER-001,2026-10-11 16:05:00,Asia/Tokyo,phone_gps,Demo Bus Terminal,transit_hub,35.683218,139.754548,13,,TEST-DEVICE-7F3A,SENSOR-DEMO-08,recorded,DEMO-LOC-EVID-00007,True
+LOC-00242,SYNTH-USER-001,2026-10-12 10:39:00,Asia/Tokyo,building_access_log,Demo Central Station,transit_hub,35.679852,139.768372,15,,,SENSOR-DEMO-27,low_confidence,DEMO-LOC-EVID-00242,True
+LOC-00020,SYNTH-USER-001,2026-10-12 22:10:00,Asia/Tokyo,cctv_face_match_demo,Demo Bus Terminal,transit_hub,35.682511,139.755025,32,0.75,,SENSOR-DEMO-06,recorded,DEMO-LOC-EVID-00020,True
+LOC-00206,SYNTH-USER-001,2026-10-13 09:51:00,Asia/Tokyo,cctv_face_match_demo,Demo Ward Office North,government,35.68969,139.700931,37,0.78,,SENSOR-DEMO-24,recorded,DEMO-LOC-EVID-00206,True
+LOC-00124,SYNTH-USER-001,2026-10-13 11:55:00,Asia/Tokyo,phone_gps,Demo Apartment Block,residential,35.66411,139.73044,23,,TEST-DEVICE-7F3A,SENSOR-DEMO-28,processed,DEMO-LOC-EVID-00124,True
+LOC-00183,SYNTH-USER-001,2026-10-13 17:15:00,Asia/Tokyo,real_time_location_share,Demo Shopping Street,retail,35.674391,139.765016,20,,TEST-DEVICE-7F3A,SENSOR-DEMO-14,low_confidence,DEMO-LOC-EVID-00183,True
+LOC-00147,SYNTH-USER-001,2026-10-14 00:43:00,Asia/Tokyo,phone_gps,Demo University Gate,campus,35.701523,139.713661,22,,TEST-DEVICE-7F3A,SENSOR-DEMO-08,recorded,DEMO-LOC-EVID-00147,True
+LOC-00208,SYNTH-USER-001,2026-10-14 00:51:00,Asia/Tokyo,phone_wifi_positioning,Demo University Gate,campus,35.699752,139.71639,62,,TEST-DEVICE-7F3A,SENSOR-DEMO-26,recorded,DEMO-LOC-EVID-00208,True
+LOC-00118,SYNTH-USER-001,2026-10-14 01:07:00,Asia/Tokyo,building_access_log,Demo Bus Terminal,transit_hub,35.681202,139.756249,20,,,SENSOR-DEMO-11,low_confidence,DEMO-LOC-EVID-00118,True
+LOC-00008,SYNTH-USER-001,2026-10-14 14:54:00,Asia/Tokyo,cctv_face_match_demo,Demo Riverside Park,park,35.690307,139.710781,34,0.69,,SENSOR-DEMO-25,low_confidence,DEMO-LOC-EVID-00008,True
+LOC-00028,SYNTH-USER-001,2026-10-14 16:53:00,Asia/Tokyo,cctv_face_match_demo,Demo Apartment Block,residential,35.666232,139.73095,43,0.96,,SENSOR-DEMO-14,recorded,DEMO-LOC-EVID-00028,True
+LOC-00255,SYNTH-USER-001,2026-10-14 17:40:00,Asia/Tokyo,real_time_location_share,Demo Ward Office North,government,35.690539,139.701682,7,,TEST-DEVICE-7F3A,SENSOR-DEMO-12,low_confidence,DEMO-LOC-EVID-00255,True
+LOC-00216,SYNTH-USER-001,2026-10-15 10:25:00,Asia/Tokyo,phone_gps,Demo Bus Terminal,transit_hub,35.682259,139.75579,11,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,low_confidence,DEMO-LOC-EVID-00216,True
+LOC-00155,SYNTH-USER-001,2026-10-16 17:16:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.688805,139.699538,14,,TEST-DEVICE-7F3A,SENSOR-DEMO-14,processed,DEMO-LOC-EVID-00155,True
+LOC-00023,SYNTH-USER-001,2026-10-17 18:03:00,Asia/Tokyo,phone_wifi_positioning,Demo Ward Office North,government,35.688131,139.700193,59,,TEST-DEVICE-7F3A,SENSOR-DEMO-15,low_confidence,DEMO-LOC-EVID-00023,True
+LOC-00051,SYNTH-USER-001,2026-10-18 05:25:00,Asia/Tokyo,phone_gps,Demo Clinic,healthcare,35.676241,139.748853,17,,TEST-DEVICE-7F3A,SENSOR-DEMO-23,processed,DEMO-LOC-EVID-00051,True
+LOC-00175,SYNTH-USER-001,2026-10-18 06:10:00,Asia/Tokyo,phone_gps,Demo Apartment Block,residential,35.665712,139.731149,23,,TEST-DEVICE-7F3A,SENSOR-DEMO-19,processed,DEMO-LOC-EVID-00175,True
+LOC-00126,SYNTH-USER-001,2026-10-18 10:02:00,Asia/Tokyo,cctv_face_match_demo,Demo Bus Terminal,transit_hub,35.681127,139.756221,41,0.97,,SENSOR-DEMO-01,recorded,DEMO-LOC-EVID-00126,True
+LOC-00070,SYNTH-USER-001,2026-10-18 13:41:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.689544,139.700596,18,,TEST-DEVICE-7F3A,SENSOR-DEMO-16,recorded,DEMO-LOC-EVID-00070,True
+LOC-00127,SYNTH-USER-001,2026-10-18 14:06:00,Asia/Tokyo,real_time_location_share,Demo University Gate,campus,35.700863,139.716243,11,,TEST-DEVICE-7F3A,SENSOR-DEMO-13,recorded,DEMO-LOC-EVID-00127,True
+LOC-00086,SYNTH-USER-001,2026-10-18 19:00:00,Asia/Tokyo,phone_gps,Demo Shopping Street,retail,35.672395,139.766324,18,,TEST-DEVICE-7F3A,SENSOR-DEMO-25,processed,DEMO-LOC-EVID-00086,True
+LOC-00228,SYNTH-USER-001,2026-10-19 01:54:00,Asia/Tokyo,real_time_location_share,Demo Bus Terminal,transit_hub,35.681235,139.753519,18,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,recorded,DEMO-LOC-EVID-00228,True
+LOC-00076,SYNTH-USER-001,2026-10-19 09:50:00,Asia/Tokyo,phone_gps,Demo Bus Terminal,transit_hub,35.680621,139.753617,19,,TEST-DEVICE-7F3A,SENSOR-DEMO-26,processed,DEMO-LOC-EVID-00076,True
+LOC-00026,SYNTH-USER-001,2026-10-19 11:14:00,Asia/Tokyo,real_time_location_share,Demo Ward Office North,government,35.688157,139.700542,16,,TEST-DEVICE-7F3A,SENSOR-DEMO-18,recorded,DEMO-LOC-EVID-00026,True
+LOC-00254,SYNTH-USER-001,2026-10-19 15:06:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.688532,139.701507,19,,TEST-DEVICE-7F3A,SENSOR-DEMO-02,recorded,DEMO-LOC-EVID-00254,True
+LOC-00040,SYNTH-USER-001,2026-10-19 15:22:00,Asia/Tokyo,real_time_location_share,Demo Central Station,transit_hub,35.682357,139.766547,14,,TEST-DEVICE-7F3A,SENSOR-DEMO-17,processed,DEMO-LOC-EVID-00040,True
+LOC-00130,SYNTH-USER-001,2026-10-19 18:44:00,Asia/Tokyo,phone_gps,Demo Library,public_facility,35.693637,139.721092,13,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,processed,DEMO-LOC-EVID-00130,True
+LOC-00052,SYNTH-USER-001,2026-10-20 19:44:00,Asia/Tokyo,phone_wifi_positioning,Demo Riverside Park,park,35.691496,139.709101,56,,TEST-DEVICE-7F3A,SENSOR-DEMO-28,recorded,DEMO-LOC-EVID-00052,True
+LOC-00110,SYNTH-USER-001,2026-10-21 03:00:00,Asia/Tokyo,cctv_face_match_demo,Demo University Gate,campus,35.699634,139.713691,33,0.97,,SENSOR-DEMO-03,processed,DEMO-LOC-EVID-00110,True
+LOC-00205,SYNTH-USER-001,2026-10-22 03:08:00,Asia/Tokyo,cctv_face_match_demo,Demo Apartment Block,residential,35.665918,139.72881,43,0.95,,SENSOR-DEMO-05,processed,DEMO-LOC-EVID-00205,True
+LOC-00056,SYNTH-USER-001,2026-10-22 20:09:00,Asia/Tokyo,cctv_face_match_demo,Demo Clinic,healthcare,35.675162,139.749607,49,0.67,,SENSOR-DEMO-29,recorded,DEMO-LOC-EVID-00056,True
+LOC-00139,SYNTH-USER-001,2026-10-23 05:24:00,Asia/Tokyo,phone_wifi_positioning,Demo Shopping Street,retail,35.672257,139.764563,64,,TEST-DEVICE-7F3A,SENSOR-DEMO-03,processed,DEMO-LOC-EVID-00139,True
+LOC-00068,SYNTH-USER-001,2026-10-23 07:05:00,Asia/Tokyo,cctv_face_match_demo,Demo Clinic,healthcare,35.674849,139.748923,33,0.73,,SENSOR-DEMO-13,low_confidence,DEMO-LOC-EVID-00068,True
+LOC-00034,SYNTH-USER-001,2026-10-23 07:31:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.688005,139.700158,27,,TEST-DEVICE-7F3A,SENSOR-DEMO-14,recorded,DEMO-LOC-EVID-00034,True
+LOC-00209,SYNTH-USER-001,2026-10-23 20:17:00,Asia/Tokyo,phone_wifi_positioning,Demo Riverside Park,park,35.689245,139.710303,61,,TEST-DEVICE-7F3A,SENSOR-DEMO-25,low_confidence,DEMO-LOC-EVID-00209,True
+LOC-00222,SYNTH-USER-001,2026-10-24 12:18:00,Asia/Tokyo,real_time_location_share,Demo University Gate,campus,35.700622,139.713846,21,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,recorded,DEMO-LOC-EVID-00222,True
+LOC-00168,SYNTH-USER-001,2026-10-24 20:13:00,Asia/Tokyo,phone_gps,Demo Shopping Street,retail,35.673056,139.765242,27,,TEST-DEVICE-7F3A,SENSOR-DEMO-08,processed,DEMO-LOC-EVID-00168,True
+LOC-00192,SYNTH-USER-001,2026-10-25 15:01:00,Asia/Tokyo,building_access_log,Demo Bus Terminal,transit_hub,35.682538,139.753786,15,,,SENSOR-DEMO-30,recorded,DEMO-LOC-EVID-00192,True
+LOC-00088,SYNTH-USER-001,2026-10-26 04:22:00,Asia/Tokyo,cctv_face_match_demo,Demo Riverside Park,park,35.69053,139.709639,44,0.92,,SENSOR-DEMO-25,recorded,DEMO-LOC-EVID-00088,True
+LOC-00201,SYNTH-USER-001,2026-10-26 05:36:00,Asia/Tokyo,phone_wifi_positioning,Demo University Gate,campus,35.699351,139.714616,57,,TEST-DEVICE-7F3A,SENSOR-DEMO-02,processed,DEMO-LOC-EVID-00201,True
+LOC-00193,SYNTH-USER-001,2026-10-26 12:49:00,Asia/Tokyo,phone_wifi_positioning,Demo Ward Office North,government,35.688398,139.699539,62,,TEST-DEVICE-7F3A,SENSOR-DEMO-27,recorded,DEMO-LOC-EVID-00193,True
+LOC-00231,SYNTH-USER-001,2026-10-26 18:17:00,Asia/Tokyo,cctv_face_match_demo,Demo University Gate,campus,35.699294,139.716037,45,0.88,,SENSOR-DEMO-12,processed,DEMO-LOC-EVID-00231,True
+LOC-00072,SYNTH-USER-001,2026-10-26 21:37:00,Asia/Tokyo,phone_wifi_positioning,Demo Clinic,healthcare,35.676029,139.750518,61,,TEST-DEVICE-7F3A,SENSOR-DEMO-18,recorded,DEMO-LOC-EVID-00072,True
+LOC-00061,SYNTH-USER-001,2026-10-27 03:30:00,Asia/Tokyo,phone_gps,Demo University Gate,campus,35.700505,139.715153,13,,TEST-DEVICE-7F3A,SENSOR-DEMO-21,processed,DEMO-LOC-EVID-00061,True
+LOC-00024,SYNTH-USER-001,2026-10-27 05:26:00,Asia/Tokyo,phone_gps,Demo Clinic,healthcare,35.674218,139.751397,24,,TEST-DEVICE-7F3A,SENSOR-DEMO-29,recorded,DEMO-LOC-EVID-00024,True
+LOC-00001,SYNTH-USER-001,2026-10-27 15:18:00,Asia/Tokyo,cctv_face_match_demo,Demo Library,public_facility,35.694992,139.719792,36,0.76,,SENSOR-DEMO-23,recorded,DEMO-LOC-EVID-00001,True
+LOC-00096,SYNTH-USER-001,2026-10-27 15:21:00,Asia/Tokyo,cctv_face_match_demo,Demo Central Station,transit_hub,35.681404,139.765922,42,0.73,,SENSOR-DEMO-21,low_confidence,DEMO-LOC-EVID-00096,True
+LOC-00089,SYNTH-USER-001,2026-10-27 17:30:00,Asia/Tokyo,phone_gps,Demo Central Station,transit_hub,35.681842,139.766639,23,,TEST-DEVICE-7F3A,SENSOR-DEMO-21,processed,DEMO-LOC-EVID-00089,True
+LOC-00185,SYNTH-USER-001,2026-10-27 21:04:00,Asia/Tokyo,phone_gps,Demo Central Station,transit_hub,35.681313,139.766105,23,,TEST-DEVICE-7F3A,SENSOR-DEMO-19,low_confidence,DEMO-LOC-EVID-00185,True
+LOC-00099,SYNTH-USER-001,2026-10-28 03:29:00,Asia/Tokyo,cctv_face_match_demo,Demo Shopping Street,retail,35.674068,139.766191,45,0.81,,SENSOR-DEMO-03,processed,DEMO-LOC-EVID-00099,True
+LOC-00150,SYNTH-USER-001,2026-10-28 04:15:00,Asia/Tokyo,phone_wifi_positioning,Demo Shopping Street,retail,35.671746,139.763963,56,,TEST-DEVICE-7F3A,SENSOR-DEMO-24,processed,DEMO-LOC-EVID-00150,True
+LOC-00114,SYNTH-USER-001,2026-10-28 10:47:00,Asia/Tokyo,phone_wifi_positioning,Demo Clinic,healthcare,35.675133,139.750096,59,,TEST-DEVICE-7F3A,SENSOR-DEMO-08,processed,DEMO-LOC-EVID-00114,True
+LOC-00078,SYNTH-USER-001,2026-10-28 12:41:00,Asia/Tokyo,phone_gps,Demo Library,public_facility,35.695029,139.71997,27,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,processed,DEMO-LOC-EVID-00078,True
+LOC-00120,SYNTH-USER-001,2026-10-28 15:27:00,Asia/Tokyo,cctv_face_match_demo,Demo Riverside Park,park,35.691346,139.711139,37,0.85,,SENSOR-DEMO-14,low_confidence,DEMO-LOC-EVID-00120,True
+LOC-00180,SYNTH-USER-001,2026-10-29 02:06:00,Asia/Tokyo,cctv_face_match_demo,Demo University Gate,campus,35.70068,139.715032,45,0.84,,SENSOR-DEMO-19,processed,DEMO-LOC-EVID-00180,True
+LOC-00103,SYNTH-USER-001,2026-10-29 14:20:00,Asia/Tokyo,phone_wifi_positioning,Demo University Gate,campus,35.701422,139.714603,59,,TEST-DEVICE-7F3A,SENSOR-DEMO-08,recorded,DEMO-LOC-EVID-00103,True
+LOC-00178,SYNTH-USER-001,2026-10-29 19:38:00,Asia/Tokyo,phone_wifi_positioning,Demo Apartment Block,residential,35.665261,139.729544,66,,TEST-DEVICE-7F3A,SENSOR-DEMO-20,recorded,DEMO-LOC-EVID-00178,True
+LOC-00212,SYNTH-USER-001,2026-10-30 02:20:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.690517,139.700363,26,,TEST-DEVICE-7F3A,SENSOR-DEMO-22,recorded,DEMO-LOC-EVID-00212,True
+LOC-00151,SYNTH-USER-001,2026-10-30 02:47:00,Asia/Tokyo,cctv_face_match_demo,Demo Library,public_facility,35.693516,139.719425,43,0.9,,SENSOR-DEMO-04,recorded,DEMO-LOC-EVID-00151,True
+LOC-00251,SYNTH-USER-001,2026-10-30 05:41:00,Asia/Tokyo,building_access_log,Demo Library,public_facility,35.693585,139.720602,20,,,SENSOR-DEMO-19,recorded,DEMO-LOC-EVID-00251,True
+LOC-00067,SYNTH-USER-001,2026-10-30 08:33:00,Asia/Tokyo,building_access_log,Demo Library,public_facility,35.693892,139.719612,19,,,SENSOR-DEMO-04,processed,DEMO-LOC-EVID-00067,True
+LOC-00014,SYNTH-USER-001,2026-10-30 13:23:00,Asia/Tokyo,phone_gps,Demo Clinic,healthcare,35.676373,139.749852,19,,TEST-DEVICE-7F3A,SENSOR-DEMO-23,recorded,DEMO-LOC-EVID-00014,True
+LOC-00234,SYNTH-USER-001,2026-10-30 23:42:00,Asia/Tokyo,phone_gps,Demo Library,public_facility,35.694201,139.721331,13,,TEST-DEVICE-7F3A,SENSOR-DEMO-25,low_confidence,DEMO-LOC-EVID-00234,True
+LOC-00196,SYNTH-USER-001,2026-10-31 01:58:00,Asia/Tokyo,real_time_location_share,Demo Central Station,transit_hub,35.682242,139.765879,19,,TEST-DEVICE-7F3A,SENSOR-DEMO-21,low_confidence,DEMO-LOC-EVID-00196,True
+LOC-00098,SYNTH-USER-001,2026-10-31 09:23:00,Asia/Tokyo,real_time_location_share,Demo Ward Office North,government,35.689945,139.701256,5,,TEST-DEVICE-7F3A,SENSOR-DEMO-24,processed,DEMO-LOC-EVID-00098,True
+LOC-00038,SYNTH-USER-001,2026-10-31 13:23:00,Asia/Tokyo,cctv_face_match_demo,Demo Ward Office North,government,35.689638,139.701541,37,0.93,,SENSOR-DEMO-22,processed,DEMO-LOC-EVID-00038,True
+LOC-00220,SYNTH-USER-001,2026-10-31 18:50:00,Asia/Tokyo,phone_gps,Demo Apartment Block,residential,35.663692,139.730637,27,,TEST-DEVICE-7F3A,SENSOR-DEMO-21,recorded,DEMO-LOC-EVID-00220,True
+LOC-00148,SYNTH-USER-001,2026-11-01 07:02:00,Asia/Tokyo,building_access_log,Demo Apartment Block,residential,35.664479,139.730402,16,,,SENSOR-DEMO-16,recorded,DEMO-LOC-EVID-00148,True
+LOC-00021,SYNTH-USER-001,2026-11-01 09:31:00,Asia/Tokyo,cctv_face_match_demo,Demo Clinic,healthcare,35.6765,139.748965,41,0.93,,SENSOR-DEMO-04,low_confidence,DEMO-LOC-EVID-00021,True
+LOC-00085,SYNTH-USER-001,2026-11-01 10:49:00,Asia/Tokyo,phone_gps,Demo Bus Terminal,transit_hub,35.682816,139.755663,17,,TEST-DEVICE-7F3A,SENSOR-DEMO-20,processed,DEMO-LOC-EVID-00085,True
+LOC-00171,SYNTH-USER-001,2026-11-01 12:26:00,Asia/Tokyo,real_time_location_share,Demo Clinic,healthcare,35.675063,139.749545,8,,TEST-DEVICE-7F3A,SENSOR-DEMO-15,low_confidence,DEMO-LOC-EVID-00171,True
+LOC-00199,SYNTH-USER-001,2026-11-01 13:54:00,Asia/Tokyo,cctv_face_match_demo,Demo Central Station,transit_hub,35.681579,139.76811,32,0.67,,SENSOR-DEMO-28,recorded,DEMO-LOC-EVID-00199,True
+LOC-00115,SYNTH-USER-001,2026-11-01 19:11:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.690812,139.701275,12,,TEST-DEVICE-7F3A,SENSOR-DEMO-02,low_confidence,DEMO-LOC-EVID-00115,True
+LOC-00113,SYNTH-USER-001,2026-11-01 22:42:00,Asia/Tokyo,cctv_face_match_demo,Demo University Gate,campus,35.700212,139.715087,39,0.93,,SENSOR-DEMO-25,recorded,DEMO-LOC-EVID-00113,True
+LOC-00153,SYNTH-USER-001,2026-11-02 12:08:00,Asia/Tokyo,cctv_face_match_demo,Demo Bus Terminal,transit_hub,35.682294,139.754473,44,0.62,,SENSOR-DEMO-14,processed,DEMO-LOC-EVID-00153,True
+LOC-00149,SYNTH-USER-001,2026-11-02 16:16:00,Asia/Tokyo,building_access_log,Demo Bus Terminal,transit_hub,35.681796,139.755539,14,,,SENSOR-DEMO-03,low_confidence,DEMO-LOC-EVID-00149,True
+LOC-00102,SYNTH-USER-001,2026-11-03 00:27:00,Asia/Tokyo,cctv_face_match_demo,Demo Shopping Street,retail,35.671855,139.76442,44,0.87,,SENSOR-DEMO-30,low_confidence,DEMO-LOC-EVID-00102,True
+LOC-00129,SYNTH-USER-001,2026-11-03 00:39:00,Asia/Tokyo,real_time_location_share,Demo Bus Terminal,transit_hub,35.681898,139.755908,20,,TEST-DEVICE-7F3A,SENSOR-DEMO-25,processed,DEMO-LOC-EVID-00129,True
+LOC-00005,SYNTH-USER-001,2026-11-03 05:28:00,Asia/Tokyo,phone_gps,Demo University Gate,campus,35.698918,139.714807,21,,TEST-DEVICE-7F3A,SENSOR-DEMO-17,recorded,DEMO-LOC-EVID-00005,True
+LOC-00161,SYNTH-USER-001,2026-11-03 12:23:00,Asia/Tokyo,building_access_log,Demo University Gate,campus,35.699199,139.716492,7,,,SENSOR-DEMO-22,low_confidence,DEMO-LOC-EVID-00161,True
+LOC-00025,SYNTH-USER-001,2026-11-03 18:33:00,Asia/Tokyo,phone_gps,Demo Clinic,healthcare,35.674345,139.749646,25,,TEST-DEVICE-7F3A,SENSOR-DEMO-14,recorded,DEMO-LOC-EVID-00025,True
+LOC-00016,SYNTH-USER-001,2026-11-04 05:30:00,Asia/Tokyo,phone_gps,Demo Riverside Park,park,35.690823,139.710537,10,,TEST-DEVICE-7F3A,SENSOR-DEMO-26,low_confidence,DEMO-LOC-EVID-00016,True
+LOC-00169,SYNTH-USER-001,2026-11-04 08:16:00,Asia/Tokyo,phone_gps,Demo Apartment Block,residential,35.665539,139.730571,13,,TEST-DEVICE-7F3A,SENSOR-DEMO-12,recorded,DEMO-LOC-EVID-00169,True
+LOC-00230,SYNTH-USER-001,2026-11-04 12:59:00,Asia/Tokyo,cctv_face_match_demo,Demo Riverside Park,park,35.690089,139.709215,47,0.98,,SENSOR-DEMO-05,low_confidence,DEMO-LOC-EVID-00230,True
+LOC-00158,SYNTH-USER-001,2026-11-04 20:52:00,Asia/Tokyo,phone_gps,Demo Library,public_facility,35.694792,139.720971,13,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,processed,DEMO-LOC-EVID-00158,True
+LOC-00043,SYNTH-USER-001,2026-11-05 11:38:00,Asia/Tokyo,building_access_log,Demo Library,public_facility,35.694989,139.719993,18,,,SENSOR-DEMO-09,recorded,DEMO-LOC-EVID-00043,True
+LOC-00176,SYNTH-USER-001,2026-11-05 16:25:00,Asia/Tokyo,phone_wifi_positioning,Demo Central Station,transit_hub,35.680317,139.767857,54,,TEST-DEVICE-7F3A,SENSOR-DEMO-19,recorded,DEMO-LOC-EVID-00176,True
+LOC-00243,SYNTH-USER-001,2026-11-06 05:53:00,Asia/Tokyo,cctv_face_match_demo,Demo Clinic,healthcare,35.67555,139.749018,38,0.96,,SENSOR-DEMO-09,processed,DEMO-LOC-EVID-00243,True
+LOC-00006,SYNTH-USER-001,2026-11-06 07:33:00,Asia/Tokyo,real_time_location_share,Demo Riverside Park,park,35.689165,139.710837,7,,TEST-DEVICE-7F3A,SENSOR-DEMO-17,low_confidence,DEMO-LOC-EVID-00006,True
+LOC-00029,SYNTH-USER-001,2026-11-06 09:04:00,Asia/Tokyo,phone_gps,Demo Bus Terminal,transit_hub,35.681658,139.753745,16,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,processed,DEMO-LOC-EVID-00029,True
+LOC-00004,SYNTH-USER-001,2026-11-07 03:48:00,Asia/Tokyo,building_access_log,Demo Central Station,transit_hub,35.680216,139.768443,16,,,SENSOR-DEMO-27,low_confidence,DEMO-LOC-EVID-00004,True
+LOC-00140,SYNTH-USER-001,2026-11-07 05:58:00,Asia/Tokyo,phone_gps,Demo Clinic,healthcare,35.676471,139.749178,11,,TEST-DEVICE-7F3A,SENSOR-DEMO-21,low_confidence,DEMO-LOC-EVID-00140,True
+LOC-00093,SYNTH-USER-001,2026-11-07 07:54:00,Asia/Tokyo,phone_gps,Demo Clinic,healthcare,35.674098,139.751392,19,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,low_confidence,DEMO-LOC-EVID-00093,True
+LOC-00135,SYNTH-USER-001,2026-11-07 19:53:00,Asia/Tokyo,real_time_location_share,Demo Ward Office North,government,35.688694,139.701222,5,,TEST-DEVICE-7F3A,SENSOR-DEMO-07,low_confidence,DEMO-LOC-EVID-00135,True
+LOC-00092,SYNTH-USER-001,2026-11-07 21:52:00,Asia/Tokyo,phone_wifi_positioning,Demo Library,public_facility,35.693802,139.720812,52,,TEST-DEVICE-7F3A,SENSOR-DEMO-18,recorded,DEMO-LOC-EVID-00092,True
+LOC-00122,SYNTH-USER-001,2026-11-08 04:28:00,Asia/Tokyo,cctv_face_match_demo,Demo Apartment Block,residential,35.664629,139.730763,47,0.71,,SENSOR-DEMO-08,processed,DEMO-LOC-EVID-00122,True
+LOC-00095,SYNTH-USER-001,2026-11-08 07:53:00,Asia/Tokyo,building_access_log,Demo Ward Office North,government,35.688109,139.701609,17,,,SENSOR-DEMO-06,low_confidence,DEMO-LOC-EVID-00095,True
+LOC-00069,SYNTH-USER-001,2026-11-08 08:25:00,Asia/Tokyo,building_access_log,Demo Shopping Street,retail,35.674207,139.76594,20,,,SENSOR-DEMO-24,processed,DEMO-LOC-EVID-00069,True
+LOC-00165,SYNTH-USER-001,2026-11-08 08:47:00,Asia/Tokyo,cctv_face_match_demo,Demo Bus Terminal,transit_hub,35.683405,139.755605,49,0.84,,SENSOR-DEMO-30,recorded,DEMO-LOC-EVID-00165,True
+LOC-00116,SYNTH-USER-001,2026-11-08 10:50:00,Asia/Tokyo,phone_gps,Demo Central Station,transit_hub,35.679902,139.767382,23,,TEST-DEVICE-7F3A,SENSOR-DEMO-20,low_confidence,DEMO-LOC-EVID-00116,True
+LOC-00033,SYNTH-USER-001,2026-11-08 12:07:00,Asia/Tokyo,cctv_face_match_demo,Demo Clinic,healthcare,35.67601,139.749999,49,0.63,,SENSOR-DEMO-17,low_confidence,DEMO-LOC-EVID-00033,True
+LOC-00156,SYNTH-USER-001,2026-11-08 14:54:00,Asia/Tokyo,phone_gps,Demo Riverside Park,park,35.688731,139.709255,16,,TEST-DEVICE-7F3A,SENSOR-DEMO-24,low_confidence,DEMO-LOC-EVID-00156,True
+LOC-00181,SYNTH-USER-001,2026-11-08 19:08:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.689612,139.701857,14,,TEST-DEVICE-7F3A,SENSOR-DEMO-18,recorded,DEMO-LOC-EVID-00181,True
+LOC-00044,SYNTH-USER-001,2026-11-08 22:20:00,Asia/Tokyo,phone_gps,Demo University Gate,campus,35.701585,139.714041,18,,TEST-DEVICE-7F3A,SENSOR-DEMO-11,recorded,DEMO-LOC-EVID-00044,True
+LOC-00233,SYNTH-USER-001,2026-11-09 21:14:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.688783,139.700045,21,,TEST-DEVICE-7F3A,SENSOR-DEMO-23,low_confidence,DEMO-LOC-EVID-00233,True
+LOC-00217,SYNTH-USER-001,2026-11-10 02:42:00,Asia/Tokyo,cctv_face_match_demo,Demo Shopping Street,retail,35.671759,139.764803,46,0.85,,SENSOR-DEMO-02,processed,DEMO-LOC-EVID-00217,True
+LOC-00189,SYNTH-USER-001,2026-11-10 06:09:00,Asia/Tokyo,real_time_location_share,Demo University Gate,campus,35.699311,139.715932,23,,TEST-DEVICE-7F3A,SENSOR-DEMO-23,processed,DEMO-LOC-EVID-00189,True
+LOC-00200,SYNTH-USER-001,2026-11-10 11:00:00,Asia/Tokyo,cctv_face_match_demo,Demo Clinic,healthcare,35.676374,139.749107,36,0.95,,SENSOR-DEMO-10,recorded,DEMO-LOC-EVID-00200,True
+LOC-00046,SYNTH-USER-001,2026-11-10 16:43:00,Asia/Tokyo,phone_gps,Demo Library,public_facility,35.69568,139.721235,22,,TEST-DEVICE-7F3A,SENSOR-DEMO-09,low_confidence,DEMO-LOC-EVID-00046,True
+LOC-00244,SYNTH-USER-001,2026-11-10 21:19:00,Asia/Tokyo,cctv_face_match_demo,Demo Ward Office North,government,35.689858,139.699837,41,0.8,,SENSOR-DEMO-29,low_confidence,DEMO-LOC-EVID-00244,True
+LOC-00101,SYNTH-USER-001,2026-11-10 22:54:00,Asia/Tokyo,building_access_log,Demo Riverside Park,park,35.689406,139.710669,2,,,SENSOR-DEMO-09,low_confidence,DEMO-LOC-EVID-00101,True
+LOC-00112,SYNTH-USER-001,2026-11-11 02:50:00,Asia/Tokyo,phone_gps,Demo Apartment Block,residential,35.665548,139.730485,26,,TEST-DEVICE-7F3A,SENSOR-DEMO-05,low_confidence,DEMO-LOC-EVID-00112,True
+LOC-00236,SYNTH-USER-001,2026-11-11 10:13:00,Asia/Tokyo,phone_gps,Demo Riverside Park,park,35.691057,139.708771,18,,TEST-DEVICE-7F3A,SENSOR-DEMO-27,low_confidence,DEMO-LOC-EVID-00236,True
+LOC-00012,SYNTH-USER-001,2026-11-11 10:13:00,Asia/Tokyo,cctv_face_match_demo,Demo Central Station,transit_hub,35.682195,139.76583,34,0.85,,SENSOR-DEMO-17,processed,DEMO-LOC-EVID-00012,True
+LOC-00053,SYNTH-USER-001,2026-11-11 10:30:00,Asia/Tokyo,real_time_location_share,Demo Ward Office North,government,35.689335,139.699363,15,,TEST-DEVICE-7F3A,SENSOR-DEMO-22,processed,DEMO-LOC-EVID-00053,True
+LOC-00136,SYNTH-USER-001,2026-11-11 19:10:00,Asia/Tokyo,cctv_face_match_demo,Demo Library,public_facility,35.695413,139.721302,47,0.86,,SENSOR-DEMO-01,recorded,DEMO-LOC-EVID-00136,True
+LOC-00003,SYNTH-USER-001,2026-11-12 03:20:00,Asia/Tokyo,real_time_location_share,Demo University Gate,campus,35.700327,139.71522,18,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,recorded,DEMO-LOC-EVID-00003,True
+LOC-00013,SYNTH-USER-001,2026-11-12 09:48:00,Asia/Tokyo,building_access_log,Demo Bus Terminal,transit_hub,35.682717,139.753623,20,,,SENSOR-DEMO-21,recorded,DEMO-LOC-EVID-00013,True
+LOC-00213,SYNTH-USER-001,2026-11-13 03:56:00,Asia/Tokyo,cctv_face_match_demo,Demo University Gate,campus,35.698803,139.714287,33,0.96,,SENSOR-DEMO-26,processed,DEMO-LOC-EVID-00213,True
+LOC-00104,SYNTH-USER-001,2026-11-13 19:36:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.690967,139.700221,26,,TEST-DEVICE-7F3A,SENSOR-DEMO-30,processed,DEMO-LOC-EVID-00104,True
+LOC-00245,SYNTH-USER-001,2026-11-13 21:27:00,Asia/Tokyo,cctv_face_match_demo,Demo Central Station,transit_hub,35.680849,139.766858,48,0.71,,SENSOR-DEMO-26,low_confidence,DEMO-LOC-EVID-00245,True
+LOC-00090,SYNTH-USER-001,2026-11-13 21:33:00,Asia/Tokyo,cctv_face_match_demo,Demo Shopping Street,retail,35.673116,139.766299,40,0.67,,SENSOR-DEMO-20,low_confidence,DEMO-LOC-EVID-00090,True
+LOC-00170,SYNTH-USER-001,2026-11-14 05:37:00,Asia/Tokyo,phone_gps,Demo University Gate,campus,35.701362,139.713758,13,,TEST-DEVICE-7F3A,SENSOR-DEMO-12,processed,DEMO-LOC-EVID-00170,True
+LOC-00182,SYNTH-USER-001,2026-11-14 20:38:00,Asia/Tokyo,cctv_face_match_demo,Demo Riverside Park,park,35.689444,139.709853,33,0.94,,SENSOR-DEMO-01,processed,DEMO-LOC-EVID-00182,True
+LOC-00253,SYNTH-USER-001,2026-11-14 22:22:00,Asia/Tokyo,cctv_face_match_demo,Demo Central Station,transit_hub,35.680398,139.766256,48,0.8,,SENSOR-DEMO-11,low_confidence,DEMO-LOC-EVID-00253,True
+LOC-00133,SYNTH-USER-001,2026-11-14 22:43:00,Asia/Tokyo,cctv_face_match_demo,Demo Clinic,healthcare,35.675885,139.749008,49,0.8,,SENSOR-DEMO-30,low_confidence,DEMO-LOC-EVID-00133,True
+LOC-00184,SYNTH-USER-001,2026-11-15 01:11:00,Asia/Tokyo,phone_wifi_positioning,Demo Apartment Block,residential,35.664832,139.729002,70,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,recorded,DEMO-LOC-EVID-00184,True
+LOC-00009,SYNTH-USER-001,2026-11-15 06:24:00,Asia/Tokyo,real_time_location_share,Demo Clinic,healthcare,35.67578,139.749847,23,,TEST-DEVICE-7F3A,SENSOR-DEMO-21,low_confidence,DEMO-LOC-EVID-00009,True
+LOC-00198,SYNTH-USER-001,2026-11-15 07:43:00,Asia/Tokyo,phone_gps,Demo Riverside Park,park,35.689351,139.710142,13,,TEST-DEVICE-7F3A,SENSOR-DEMO-19,processed,DEMO-LOC-EVID-00198,True
+LOC-00211,SYNTH-USER-001,2026-11-15 08:05:00,Asia/Tokyo,cctv_face_match_demo,Demo Apartment Block,residential,35.664999,139.730282,48,0.95,,SENSOR-DEMO-01,processed,DEMO-LOC-EVID-00211,True
+LOC-00186,SYNTH-USER-001,2026-11-15 09:01:00,Asia/Tokyo,phone_gps,Demo Bus Terminal,transit_hub,35.682218,139.754304,26,,TEST-DEVICE-7F3A,SENSOR-DEMO-27,processed,DEMO-LOC-EVID-00186,True
+LOC-00121,SYNTH-USER-001,2026-11-15 09:42:00,Asia/Tokyo,building_access_log,Demo Central Station,transit_hub,35.682525,139.767614,18,,,SENSOR-DEMO-11,low_confidence,DEMO-LOC-EVID-00121,True
+LOC-00157,SYNTH-USER-001,2026-11-15 10:05:00,Asia/Tokyo,phone_gps,Demo Shopping Street,retail,35.671906,139.76352,21,,TEST-DEVICE-7F3A,SENSOR-DEMO-11,low_confidence,DEMO-LOC-EVID-00157,True
+LOC-00221,SYNTH-USER-001,2026-11-15 10:51:00,Asia/Tokyo,phone_gps,Demo Clinic,healthcare,35.673666,139.751078,14,,TEST-DEVICE-7F3A,SENSOR-DEMO-12,recorded,DEMO-LOC-EVID-00221,True
+LOC-00132,SYNTH-USER-001,2026-11-15 17:44:00,Asia/Tokyo,phone_wifi_positioning,Demo Bus Terminal,transit_hub,35.682555,139.754272,67,,TEST-DEVICE-7F3A,SENSOR-DEMO-24,low_confidence,DEMO-LOC-EVID-00132,True
+LOC-00002,SYNTH-USER-001,2026-11-15 19:50:00,Asia/Tokyo,real_time_location_share,Demo Bus Terminal,transit_hub,35.682919,139.753716,6,,TEST-DEVICE-7F3A,SENSOR-DEMO-14,recorded,DEMO-LOC-EVID-00002,True
+LOC-00138,SYNTH-USER-001,2026-11-16 00:06:00,Asia/Tokyo,real_time_location_share,Demo Apartment Block,residential,35.666229,139.728821,8,,TEST-DEVICE-7F3A,SENSOR-DEMO-17,recorded,DEMO-LOC-EVID-00138,True
+LOC-00247,SYNTH-USER-001,2026-11-16 00:29:00,Asia/Tokyo,phone_gps,Demo Library,public_facility,35.694039,139.719457,16,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,processed,DEMO-LOC-EVID-00247,True
+LOC-00015,SYNTH-USER-001,2026-11-16 05:12:00,Asia/Tokyo,cctv_face_match_demo,Demo Ward Office North,government,35.690123,139.702073,48,0.81,,SENSOR-DEMO-06,processed,DEMO-LOC-EVID-00015,True
+LOC-00214,SYNTH-USER-001,2026-11-16 09:42:00,Asia/Tokyo,phone_wifi_positioning,Demo Riverside Park,park,35.690003,139.709746,64,,TEST-DEVICE-7F3A,SENSOR-DEMO-03,low_confidence,DEMO-LOC-EVID-00214,True
+LOC-00108,SYNTH-USER-001,2026-11-16 17:55:00,Asia/Tokyo,real_time_location_share,Demo Clinic,healthcare,35.67486,139.75004,19,,TEST-DEVICE-7F3A,SENSOR-DEMO-19,recorded,DEMO-LOC-EVID-00108,True
+LOC-00219,SYNTH-USER-001,2026-11-17 08:53:00,Asia/Tokyo,cctv_face_match_demo,Demo Riverside Park,park,35.688881,139.710843,40,0.89,,SENSOR-DEMO-04,recorded,DEMO-LOC-EVID-00219,True
+LOC-00060,SYNTH-USER-001,2026-11-17 10:48:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.688486,139.701904,16,,TEST-DEVICE-7F3A,SENSOR-DEMO-12,low_confidence,DEMO-LOC-EVID-00060,True
+LOC-00077,SYNTH-USER-001,2026-11-17 13:29:00,Asia/Tokyo,cctv_face_match_demo,Demo Clinic,healthcare,35.676179,139.748919,42,0.68,,SENSOR-DEMO-20,low_confidence,DEMO-LOC-EVID-00077,True
+LOC-00097,SYNTH-USER-001,2026-11-18 00:23:00,Asia/Tokyo,real_time_location_share,Demo Clinic,healthcare,35.673903,139.750013,13,,TEST-DEVICE-7F3A,SENSOR-DEMO-07,recorded,DEMO-LOC-EVID-00097,True
+LOC-00106,SYNTH-USER-001,2026-11-18 08:48:00,Asia/Tokyo,cctv_face_match_demo,Demo Library,public_facility,35.695193,139.718685,49,0.95,,SENSOR-DEMO-07,low_confidence,DEMO-LOC-EVID-00106,True
+LOC-00050,SYNTH-USER-001,2026-11-18 11:37:00,Asia/Tokyo,phone_gps,Demo Library,public_facility,35.695449,139.719249,12,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,low_confidence,DEMO-LOC-EVID-00050,True
+LOC-00137,SYNTH-USER-001,2026-11-18 17:38:00,Asia/Tokyo,phone_gps,Demo Bus Terminal,transit_hub,35.68055,139.755667,26,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,recorded,DEMO-LOC-EVID-00137,True
+LOC-00191,SYNTH-USER-001,2026-11-18 17:47:00,Asia/Tokyo,phone_wifi_positioning,Demo Riverside Park,park,35.689005,139.711437,61,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,low_confidence,DEMO-LOC-EVID-00191,True
+LOC-00215,SYNTH-USER-001,2026-11-19 03:08:00,Asia/Tokyo,phone_wifi_positioning,Demo Bus Terminal,transit_hub,35.681332,139.75443,68,,TEST-DEVICE-7F3A,SENSOR-DEMO-30,recorded,DEMO-LOC-EVID-00215,True
+LOC-00107,SYNTH-USER-001,2026-11-19 03:21:00,Asia/Tokyo,cctv_face_match_demo,Demo Ward Office North,government,35.690563,139.700426,38,0.89,,SENSOR-DEMO-16,recorded,DEMO-LOC-EVID-00107,True
+LOC-00177,SYNTH-USER-001,2026-11-19 03:51:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.688591,139.699442,24,,TEST-DEVICE-7F3A,SENSOR-DEMO-17,low_confidence,DEMO-LOC-EVID-00177,True
+LOC-00105,SYNTH-USER-001,2026-11-19 05:13:00,Asia/Tokyo,real_time_location_share,Demo Shopping Street,retail,35.673541,139.765287,7,,TEST-DEVICE-7F3A,SENSOR-DEMO-17,processed,DEMO-LOC-EVID-00105,True
+LOC-00022,SYNTH-USER-001,2026-11-19 10:08:00,Asia/Tokyo,cctv_face_match_demo,Demo Bus Terminal,transit_hub,35.68151,139.755799,36,0.84,,SENSOR-DEMO-05,recorded,DEMO-LOC-EVID-00022,True
+LOC-00229,SYNTH-USER-001,2026-11-19 14:01:00,Asia/Tokyo,phone_wifi_positioning,Demo Library,public_facility,35.69558,139.718529,62,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,low_confidence,DEMO-LOC-EVID-00229,True
+LOC-00187,SYNTH-USER-001,2026-11-19 15:06:00,Asia/Tokyo,real_time_location_share,Demo Central Station,transit_hub,35.681024,139.766256,18,,TEST-DEVICE-7F3A,SENSOR-DEMO-04,low_confidence,DEMO-LOC-EVID-00187,True
+LOC-00041,SYNTH-USER-001,2026-11-19 17:16:00,Asia/Tokyo,phone_gps,Demo Clinic,healthcare,35.67576,139.749073,20,,TEST-DEVICE-7F3A,SENSOR-DEMO-28,recorded,DEMO-LOC-EVID-00041,True
+LOC-00065,SYNTH-USER-001,2026-11-19 22:49:00,Asia/Tokyo,phone_wifi_positioning,Demo Riverside Park,park,35.689406,139.709235,64,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,processed,DEMO-LOC-EVID-00065,True
+LOC-00032,SYNTH-USER-001,2026-11-20 05:52:00,Asia/Tokyo,phone_gps,Demo Bus Terminal,transit_hub,35.682829,139.754213,12,,TEST-DEVICE-7F3A,SENSOR-DEMO-02,recorded,DEMO-LOC-EVID-00032,True
+LOC-00059,SYNTH-USER-001,2026-11-20 11:20:00,Asia/Tokyo,real_time_location_share,Demo Ward Office North,government,35.688387,139.700609,6,,TEST-DEVICE-7F3A,SENSOR-DEMO-27,recorded,DEMO-LOC-EVID-00059,True
+LOC-00174,SYNTH-USER-001,2026-11-20 12:39:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.689279,139.700486,21,,TEST-DEVICE-7F3A,SENSOR-DEMO-21,recorded,DEMO-LOC-EVID-00174,True
+LOC-00128,SYNTH-USER-001,2026-11-20 13:02:00,Asia/Tokyo,real_time_location_share,Demo Library,public_facility,35.694642,139.720101,16,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,processed,DEMO-LOC-EVID-00128,True
+LOC-00224,SYNTH-USER-001,2026-11-20 14:45:00,Asia/Tokyo,phone_gps,Demo Apartment Block,residential,35.664245,139.731248,19,,TEST-DEVICE-7F3A,SENSOR-DEMO-09,recorded,DEMO-LOC-EVID-00224,True
+LOC-00131,SYNTH-USER-001,2026-11-20 15:43:00,Asia/Tokyo,phone_gps,Demo Apartment Block,residential,35.664089,139.72919,27,,TEST-DEVICE-7F3A,SENSOR-DEMO-27,recorded,DEMO-LOC-EVID-00131,True
+LOC-00036,SYNTH-USER-001,2026-11-20 17:33:00,Asia/Tokyo,phone_gps,Demo Central Station,transit_hub,35.68111,139.767507,20,,TEST-DEVICE-7F3A,SENSOR-DEMO-09,low_confidence,DEMO-LOC-EVID-00036,True
+LOC-00239,SYNTH-USER-001,2026-11-20 21:29:00,Asia/Tokyo,phone_gps,Demo Bus Terminal,transit_hub,35.681886,139.755912,13,,TEST-DEVICE-7F3A,SENSOR-DEMO-04,recorded,DEMO-LOC-EVID-00239,True
+LOC-00109,SYNTH-USER-001,2026-11-21 03:42:00,Asia/Tokyo,phone_wifi_positioning,Demo Clinic,healthcare,35.674425,139.748565,60,,TEST-DEVICE-7F3A,SENSOR-DEMO-27,recorded,DEMO-LOC-EVID-00109,True
+LOC-00084,SYNTH-USER-001,2026-11-21 08:16:00,Asia/Tokyo,building_access_log,Demo Library,public_facility,35.694935,139.71963,7,,,SENSOR-DEMO-15,low_confidence,DEMO-LOC-EVID-00084,True
+LOC-00252,SYNTH-USER-001,2026-11-21 13:07:00,Asia/Tokyo,real_time_location_share,Demo Shopping Street,retail,35.673931,139.766411,22,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,recorded,DEMO-LOC-EVID-00252,True
+LOC-00146,SYNTH-USER-001,2026-11-21 14:59:00,Asia/Tokyo,phone_gps,Demo Shopping Street,retail,35.674048,139.765531,26,,TEST-DEVICE-7F3A,SENSOR-DEMO-11,processed,DEMO-LOC-EVID-00146,True
+LOC-00074,SYNTH-USER-001,2026-11-22 04:47:00,Asia/Tokyo,cctv_face_match_demo,Demo Bus Terminal,transit_hub,35.68216,139.753721,48,0.79,,SENSOR-DEMO-18,processed,DEMO-LOC-EVID-00074,True
+LOC-00225,SYNTH-USER-001,2026-11-22 07:32:00,Asia/Tokyo,cctv_face_match_demo,Demo Library,public_facility,35.69552,139.718658,39,0.92,,SENSOR-DEMO-02,processed,DEMO-LOC-EVID-00225,True
+LOC-00058,SYNTH-USER-001,2026-11-22 14:53:00,Asia/Tokyo,cctv_face_match_demo,Demo University Gate,campus,35.699551,139.713722,46,0.87,,SENSOR-DEMO-12,recorded,DEMO-LOC-EVID-00058,True
+LOC-00250,SYNTH-USER-001,2026-11-22 16:37:00,Asia/Tokyo,phone_gps,Demo Apartment Block,residential,35.666018,139.731036,14,,TEST-DEVICE-7F3A,SENSOR-DEMO-08,low_confidence,DEMO-LOC-EVID-00250,True
+LOC-00091,SYNTH-USER-001,2026-11-23 16:57:00,Asia/Tokyo,phone_gps,Demo Shopping Street,retail,35.67351,139.765093,16,,TEST-DEVICE-7F3A,SENSOR-DEMO-02,recorded,DEMO-LOC-EVID-00091,True
+LOC-00145,SYNTH-USER-001,2026-11-23 17:23:00,Asia/Tokyo,real_time_location_share,Demo Ward Office North,government,35.690138,139.700295,7,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,recorded,DEMO-LOC-EVID-00145,True
+LOC-00258,SYNTH-USER-001,2026-11-23 21:34:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.690202,139.699984,14,,TEST-DEVICE-7F3A,SENSOR-DEMO-24,recorded,DEMO-LOC-EVID-00258,True
+LOC-00119,SYNTH-USER-001,2026-11-24 17:10:00,Asia/Tokyo,phone_gps,Demo Library,public_facility,35.696129,139.721457,25,,TEST-DEVICE-7F3A,SENSOR-DEMO-08,processed,DEMO-LOC-EVID-00119,True
+LOC-00018,SYNTH-USER-001,2026-11-25 03:37:00,Asia/Tokyo,phone_gps,Demo Ward Office North,government,35.689748,139.699524,20,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,low_confidence,DEMO-LOC-EVID-00018,True
+LOC-00159,SYNTH-USER-001,2026-11-25 04:44:00,Asia/Tokyo,phone_gps,Demo Shopping Street,retail,35.672033,139.764695,19,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,low_confidence,DEMO-LOC-EVID-00159,True
+LOC-00049,SYNTH-USER-001,2026-11-25 08:50:00,Asia/Tokyo,phone_wifi_positioning,Demo Ward Office North,government,35.690846,139.700216,54,,TEST-DEVICE-7F3A,SENSOR-DEMO-19,recorded,DEMO-LOC-EVID-00049,True
+LOC-00063,SYNTH-USER-001,2026-11-25 08:56:00,Asia/Tokyo,real_time_location_share,Demo Library,public_facility,35.695191,139.720976,5,,TEST-DEVICE-7F3A,SENSOR-DEMO-03,recorded,DEMO-LOC-EVID-00063,True
+LOC-00048,SYNTH-USER-001,2026-11-25 14:15:00,Asia/Tokyo,cctv_face_match_demo,Demo Clinic,healthcare,35.673702,139.750836,43,0.75,,SENSOR-DEMO-19,recorded,DEMO-LOC-EVID-00048,True
+LOC-00260,SYNTH-USER-001,2026-11-25 22:34:00,Asia/Tokyo,phone_wifi_positioning,Demo Shopping Street,retail,35.671812,139.764989,62,,TEST-DEVICE-7F3A,SENSOR-DEMO-24,recorded,DEMO-LOC-EVID-00260,True
+LOC-00083,SYNTH-USER-001,2026-11-25 22:47:00,Asia/Tokyo,real_time_location_share,Demo Clinic,healthcare,35.675708,139.748687,9,,TEST-DEVICE-7F3A,SENSOR-DEMO-17,recorded,DEMO-LOC-EVID-00083,True
+LOC-00062,SYNTH-USER-001,2026-11-26 05:14:00,Asia/Tokyo,cctv_face_match_demo,Demo Bus Terminal,transit_hub,35.682423,139.755275,50,0.68,,SENSOR-DEMO-22,low_confidence,DEMO-LOC-EVID-00062,True
+LOC-00075,SYNTH-USER-001,2026-11-27 00:29:00,Asia/Tokyo,cctv_face_match_demo,Demo University Gate,campus,35.69889,139.71462,42,0.83,,SENSOR-DEMO-12,recorded,DEMO-LOC-EVID-00075,True
+LOC-00010,SYNTH-USER-001,2026-11-27 03:17:00,Asia/Tokyo,real_time_location_share,Demo Library,public_facility,35.695382,139.718953,7,,TEST-DEVICE-7F3A,SENSOR-DEMO-16,processed,DEMO-LOC-EVID-00010,True
+LOC-00202,SYNTH-USER-001,2026-11-27 05:39:00,Asia/Tokyo,phone_wifi_positioning,Demo Riverside Park,park,35.690766,139.709788,54,,TEST-DEVICE-7F3A,SENSOR-DEMO-23,recorded,DEMO-LOC-EVID-00202,True
+LOC-00207,SYNTH-USER-001,2026-11-27 11:03:00,Asia/Tokyo,building_access_log,Demo Ward Office North,government,35.689848,139.700427,8,,,SENSOR-DEMO-03,recorded,DEMO-LOC-EVID-00207,True
+LOC-00011,SYNTH-USER-001,2026-11-27 18:16:00,Asia/Tokyo,real_time_location_share,Demo Riverside Park,park,35.690274,139.709556,7,,TEST-DEVICE-7F3A,SENSOR-DEMO-10,processed,DEMO-LOC-EVID-00011,True
+LOC-00257,SYNTH-USER-001,2026-11-28 11:29:00,Asia/Tokyo,phone_wifi_positioning,Demo Clinic,healthcare,35.674023,139.751406,63,,TEST-DEVICE-7F3A,SENSOR-DEMO-08,low_confidence,DEMO-LOC-EVID-00257,True
+LOC-00064,SYNTH-USER-001,2026-11-28 16:16:00,Asia/Tokyo,phone_wifi_positioning,Demo Riverside Park,park,35.690801,139.70975,52,,TEST-DEVICE-7F3A,SENSOR-DEMO-16,low_confidence,DEMO-LOC-EVID-00064,True
+LOC-00134,SYNTH-USER-001,2026-11-28 17:03:00,Asia/Tokyo,phone_gps,Demo Central Station,transit_hub,35.682217,139.765823,10,,TEST-DEVICE-7F3A,SENSOR-DEMO-25,recorded,DEMO-LOC-EVID-00134,True
+LOC-00017,SYNTH-USER-001,2026-11-29 05:03:00,Asia/Tokyo,cctv_face_match_demo,Demo Library,public_facility,35.693784,139.720535,41,0.71,,SENSOR-DEMO-28,low_confidence,DEMO-LOC-EVID-00017,True
+LOC-00173,SYNTH-USER-001,2026-11-29 06:30:00,Asia/Tokyo,phone_wifi_positioning,Demo University Gate,campus,35.699093,139.716452,59,,TEST-DEVICE-7F3A,SENSOR-DEMO-17,recorded,DEMO-LOC-EVID-00173,True
+LOC-00188,SYNTH-USER-001,2026-11-29 18:58:00,Asia/Tokyo,phone_gps,Demo Shopping Street,retail,35.674498,139.764849,20,,TEST-DEVICE-7F3A,SENSOR-DEMO-28,recorded,DEMO-LOC-EVID-00188,True
+LOC-00042,SYNTH-USER-001,2026-11-29 23:28:00,Asia/Tokyo,phone_gps,Demo Library,public_facility,35.695898,139.719811,21,,TEST-DEVICE-7F3A,SENSOR-DEMO-24,processed,DEMO-LOC-EVID-00042,True
+LOC-00249,SYNTH-USER-001,2026-11-30 01:56:00,Asia/Tokyo,phone_gps,Demo Shopping Street,retail,35.673949,139.766252,10,,TEST-DEVICE-7F3A,SENSOR-DEMO-25,recorded,DEMO-LOC-EVID-00249,True
+LOC-00256,SYNTH-USER-001,2026-11-30 13:27:00,Asia/Tokyo,phone_wifi_positioning,Demo Apartment Block,residential,35.66451,139.729468,57,,TEST-DEVICE-7F3A,SENSOR-DEMO-24,processed,DEMO-LOC-EVID-00256,True
+LOC-00035,SYNTH-USER-001,2026-11-30 18:20:00,Asia/Tokyo,phone_gps,Demo University Gate,campus,35.699682,139.71636,26,,TEST-DEVICE-7F3A,SENSOR-DEMO-17,low_confidence,DEMO-LOC-EVID-00035,True
+LOC-00218,SYNTH-USER-001,2026-11-30 22:04:00,Asia/Tokyo,cctv_face_match_demo,Demo Ward Office North,government,35.690124,139.701204,37,0.8,,SENSOR-DEMO-12,low_confidence,DEMO-LOC-EVID-00218,True
+LOC-00100,SYNTH-USER-001,2026-12-01 05:00:00,Asia/Tokyo,cctv_face_match_demo,Demo University Gate,campus,35.699022,139.714471,39,0.62,,SENSOR-DEMO-13,recorded,DEMO-LOC-EVID-00100,True
+LOC-00163,SYNTH-USER-001,2026-12-01 13:08:00,Asia/Tokyo,cctv_face_match_demo,Demo Clinic,healthcare,35.674408,139.749258,36,0.88,,SENSOR-DEMO-26,processed,DEMO-LOC-EVID-00163,True
+LOC-00179,SYNTH-USER-001,2026-12-01 14:28:00,Asia/Tokyo,building_access_log,Demo Riverside Park,park,35.690271,139.710516,12,,,SENSOR-DEMO-04,recorded,DEMO-LOC-EVID-00179,True
+LOC-00194,SYNTH-USER-001,2026-12-01 20:15:00,Asia/Tokyo,phone_gps,Demo Apartment Block,residential,35.665232,139.729306,22,,TEST-DEVICE-7F3A,SENSOR-DEMO-13,processed,DEMO-LOC-EVID-00194,True
+LOC-00167,SYNTH-USER-001,2026-12-01 22:57:00,Asia/Tokyo,building_access_log,Demo Apartment Block,residential,35.664495,139.730889,5,,,SENSOR-DEMO-01,recorded,DEMO-LOC-EVID-00167,True
+LOC-00144,SYNTH-USER-001,2026-12-02 14:09:00,Asia/Tokyo,real_time_location_share,Demo Riverside Park,park,35.690191,139.708599,15,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,recorded,DEMO-LOC-EVID-00144,True
+LOC-00080,SYNTH-USER-001,2026-12-02 22:03:00,Asia/Tokyo,phone_wifi_positioning,Demo Central Station,transit_hub,35.680497,139.767567,70,,TEST-DEVICE-7F3A,SENSOR-DEMO-19,recorded,DEMO-LOC-EVID-00080,True
+LOC-00160,SYNTH-USER-001,2026-12-03 13:09:00,Asia/Tokyo,building_access_log,Demo Clinic,healthcare,35.675846,139.749478,10,,,SENSOR-DEMO-27,processed,DEMO-LOC-EVID-00160,True
+LOC-00039,SYNTH-USER-001,2026-12-03 14:06:00,Asia/Tokyo,phone_wifi_positioning,Demo Clinic,healthcare,35.675934,139.748689,66,,TEST-DEVICE-7F3A,SENSOR-DEMO-02,processed,DEMO-LOC-EVID-00039,True
+LOC-00204,SYNTH-USER-001,2026-12-03 14:33:00,Asia/Tokyo,real_time_location_share,Demo Library,public_facility,35.696464,139.719767,9,,TEST-DEVICE-7F3A,SENSOR-DEMO-16,recorded,DEMO-LOC-EVID-00204,True
+LOC-00172,SYNTH-USER-001,2026-12-03 17:06:00,Asia/Tokyo,phone_gps,Demo Clinic,healthcare,35.674401,139.750931,12,,TEST-DEVICE-7F3A,SENSOR-DEMO-01,processed,DEMO-LOC-EVID-00172,True
+LOC-00237,SYNTH-USER-001,2026-12-03 17:21:00,Asia/Tokyo,cctv_face_match_demo,Demo Central Station,transit_hub,35.68227,139.766045,39,0.98,,SENSOR-DEMO-13,low_confidence,DEMO-LOC-EVID-00237,True
+LOC-00197,SYNTH-USER-001,2026-12-03 18:15:00,Asia/Tokyo,real_time_location_share,Demo Library,public_facility,35.695887,139.719693,18,,TEST-DEVICE-7F3A,SENSOR-DEMO-27,recorded,DEMO-LOC-EVID-00197,True
+LOC-00019,SYNTH-USER-001,2026-12-03 20:51:00,Asia/Tokyo,cctv_face_match_demo,Demo Apartment Block,residential,35.665627,139.728754,49,0.76,,SENSOR-DEMO-26,processed,DEMO-LOC-EVID-00019,True
+LOC-00055,SYNTH-USER-001,2026-12-04 00:39:00,Asia/Tokyo,real_time_location_share,Demo Ward Office North,government,35.689526,139.699464,11,,TEST-DEVICE-7F3A,SENSOR-DEMO-26,recorded,DEMO-LOC-EVID-00055,True
+LOC-00259,SYNTH-USER-001,2026-12-04 04:33:00,Asia/Tokyo,real_time_location_share,Demo Apartment Block,residential,35.665812,139.730202,10,,TEST-DEVICE-7F3A,SENSOR-DEMO-20,processed,DEMO-LOC-EVID-00259,True
+LOC-00117,SYNTH-USER-001,2026-12-04 07:21:00,Asia/Tokyo,phone_gps,Demo Central Station,transit_hub,35.679833,139.766917,26,,TEST-DEVICE-7F3A,SENSOR-DEMO-07,recorded,DEMO-LOC-EVID-00117,True
+LOC-00087,SYNTH-USER-001,2026-12-04 10:52:00,Asia/Tokyo,phone_wifi_positioning,Demo Shopping Street,retail,35.672967,139.764939,69,,TEST-DEVICE-7F3A,SENSOR-DEMO-30,low_confidence,DEMO-LOC-EVID-00087,True
+LOC-00031,SYNTH-USER-001,2026-12-04 12:16:00,Asia/Tokyo,phone_gps,Demo Clinic,healthcare,35.673516,139.748738,17,,TEST-DEVICE-7F3A,SENSOR-DEMO-07,recorded,DEMO-LOC-EVID-00031,True
+LOC-00123,SYNTH-USER-001,2026-12-04 16:43:00,Asia/Tokyo,real_time_location_share,Demo Ward Office North,government,35.690744,139.700787,18,,TEST-DEVICE-7F3A,SENSOR-DEMO-18,low_confidence,DEMO-LOC-EVID-00123,True
+LOC-00054,SYNTH-USER-001,2026-12-04 21:00:00,Asia/Tokyo,phone_gps,Demo University Gate,campus,35.699471,139.7144,14,,TEST-DEVICE-7F3A,SENSOR-DEMO-23,low_confidence,DEMO-LOC-EVID-00054,True
+LOC-00190,SYNTH-USER-001,2026-12-04 23:39:00,Asia/Tokyo,cctv_face_match_demo,Demo Apartment Block,residential,35.663918,139.72912,38,0.92,,SENSOR-DEMO-19,processed,DEMO-LOC-EVID-00190,True
+LOC-00027,SYNTH-USER-001,2026-12-05 01:04:00,Asia/Tokyo,real_time_location_share,Demo Bus Terminal,transit_hub,35.681355,139.755789,13,,TEST-DEVICE-7F3A,SENSOR-DEMO-15,low_confidence,DEMO-LOC-EVID-00027,True

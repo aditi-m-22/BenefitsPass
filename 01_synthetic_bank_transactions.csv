@@ -1,0 +1,121 @@
+transaction_id,subject_id,timestamp_local,timezone,transaction_type,merchant,category,amount,currency,account_token,channel,terminal_location,status,is_synthetic
+TXN-00056,SYNTH-USER-001,2026-10-01 07:19:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,142.4,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00107,SYNTH-USER-001,2026-10-01 09:42:00,Asia/Tokyo,debit,Demo Fuel Station,transport,37.42,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00015,SYNTH-USER-001,2026-10-02 06:43:00,Asia/Tokyo,debit,Metro Cafe - DEMO,food,98.74,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Mall,approved,True
+TXN-00110,SYNTH-USER-001,2026-10-02 11:35:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,178.64,JPY,TEST-ACCT-****-4821,contactless_card,Online / no physical location,reversed,True
+TXN-00102,SYNTH-USER-001,2026-10-03 11:05:00,Asia/Tokyo,credit,Central Pharmacy - DEMO,health_retail,548.29,JPY,TEST-ACCT-****-4821,contactless_card,Demo Mall,approved,True
+TXN-00024,SYNTH-USER-001,2026-10-03 23:55:00,Asia/Tokyo,debit,Utility Demo Services,utilities,46.27,JPY,TEST-ACCT-****-4821,online,Demo Station East,approved,True
+TXN-00007,SYNTH-USER-001,2026-10-05 04:42:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,177.41,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Ward North,approved,True
+TXN-00041,SYNTH-USER-001,2026-10-05 15:05:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,12.24,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Station East,approved,True
+TXN-00010,SYNTH-USER-001,2026-10-06 01:14:00,Asia/Tokyo,debit,Kita Market - DEMO,groceries,74.9,JPY,TEST-ACCT-****-4821,contactless_card,Demo Station East,approved,True
+TXN-00020,SYNTH-USER-001,2026-10-07 04:48:00,Asia/Tokyo,debit,Demo Rail Transit,transport,87.91,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Mall,approved,True
+TXN-00086,SYNTH-USER-001,2026-10-09 05:18:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,47.2,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00039,SYNTH-USER-001,2026-10-10 03:56:00,Asia/Tokyo,debit,Demo Rail Transit,transport,160.64,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Mall,approved,True
+TXN-00105,SYNTH-USER-001,2026-10-10 05:54:00,Asia/Tokyo,debit,Demo Rail Transit,transport,126.24,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00079,SYNTH-USER-001,2026-10-10 07:27:00,Asia/Tokyo,debit,Utility Demo Services,utilities,149.94,JPY,TEST-ACCT-****-4821,chip_and_pin,Online / no physical location,approved,True
+TXN-00017,SYNTH-USER-001,2026-10-10 08:55:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,93.59,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Station East,approved,True
+TXN-00076,SYNTH-USER-001,2026-10-10 12:37:00,Asia/Tokyo,credit,Kita Market - DEMO,groceries,386.99,JPY,TEST-ACCT-****-4821,online,Online / no physical location,reversed,True
+TXN-00094,SYNTH-USER-001,2026-10-11 09:35:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,143.28,JPY,TEST-ACCT-****-4821,chip_and_pin,Online / no physical location,approved,True
+TXN-00062,SYNTH-USER-001,2026-10-11 15:29:00,Asia/Tokyo,debit,Demo Rail Transit,transport,121.66,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00054,SYNTH-USER-001,2026-10-11 22:46:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,121.54,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00117,SYNTH-USER-001,2026-10-12 01:32:00,Asia/Tokyo,debit,Utility Demo Services,utilities,157.92,JPY,TEST-ACCT-****-4821,online,Demo Ward North,approved,True
+TXN-00070,SYNTH-USER-001,2026-10-12 04:39:00,Asia/Tokyo,credit,Kita Market - DEMO,groceries,396.97,JPY,TEST-ACCT-****-4821,contactless_card,Demo Ward North,approved,True
+TXN-00071,SYNTH-USER-001,2026-10-12 20:55:00,Asia/Tokyo,debit,Demo Fuel Station,transport,50.16,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Station East,approved,True
+TXN-00013,SYNTH-USER-001,2026-10-13 02:32:00,Asia/Tokyo,debit,Demo Fuel Station,transport,12.77,JPY,TEST-ACCT-****-4821,contactless_card,Demo Station East,approved,True
+TXN-00018,SYNTH-USER-001,2026-10-15 01:34:00,Asia/Tokyo,debit,Kita Market - DEMO,groceries,90.25,JPY,TEST-ACCT-****-4821,contactless_card,Demo Mall,approved,True
+TXN-00009,SYNTH-USER-001,2026-10-15 21:34:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,71.09,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Mall,approved,True
+TXN-00046,SYNTH-USER-001,2026-10-16 09:56:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,133.77,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00092,SYNTH-USER-001,2026-10-17 00:03:00,Asia/Tokyo,credit,Sakura Books - DEMO,retail,326.19,JPY,TEST-ACCT-****-4821,contactless_card,Online / no physical location,approved,True
+TXN-00115,SYNTH-USER-001,2026-10-17 09:44:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,45.49,JPY,TEST-ACCT-****-4821,online,Demo Ward North,approved,True
+TXN-00077,SYNTH-USER-001,2026-10-18 05:04:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,140.07,JPY,TEST-ACCT-****-4821,contactless_card,Demo Ward North,approved,True
+TXN-00059,SYNTH-USER-001,2026-10-18 06:09:00,Asia/Tokyo,debit,Kita Market - DEMO,groceries,177.18,JPY,TEST-ACCT-****-4821,contactless_card,Online / no physical location,approved,True
+TXN-00040,SYNTH-USER-001,2026-10-19 06:45:00,Asia/Tokyo,debit,Utility Demo Services,utilities,115.81,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00032,SYNTH-USER-001,2026-10-19 20:03:00,Asia/Tokyo,debit,Kita Market - DEMO,groceries,14.53,JPY,TEST-ACCT-****-4821,online,Demo Station East,approved,True
+TXN-00075,SYNTH-USER-001,2026-10-19 21:29:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,33.95,JPY,TEST-ACCT-****-4821,contactless_card,Demo Station East,reversed,True
+TXN-00099,SYNTH-USER-001,2026-10-20 11:41:00,Asia/Tokyo,credit,Demo Rail Transit,transport,542.51,JPY,TEST-ACCT-****-4821,contactless_card,Demo Ward North,approved,True
+TXN-00098,SYNTH-USER-001,2026-10-21 05:59:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,114.2,JPY,TEST-ACCT-****-4821,chip_and_pin,Online / no physical location,approved,True
+TXN-00082,SYNTH-USER-001,2026-10-22 02:48:00,Asia/Tokyo,debit,Demo Fuel Station,transport,121.77,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Ward North,approved,True
+TXN-00012,SYNTH-USER-001,2026-10-22 08:47:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,79.69,JPY,TEST-ACCT-****-4821,online,Demo Mall,approved,True
+TXN-00074,SYNTH-USER-001,2026-10-22 09:12:00,Asia/Tokyo,debit,Kita Market - DEMO,groceries,46.36,JPY,TEST-ACCT-****-4821,online,Demo Ward North,approved,True
+TXN-00042,SYNTH-USER-001,2026-10-23 15:10:00,Asia/Tokyo,debit,Demo Fuel Station,transport,79.56,JPY,TEST-ACCT-****-4821,contactless_card,Demo Ward North,approved,True
+TXN-00096,SYNTH-USER-001,2026-10-23 20:42:00,Asia/Tokyo,debit,Metro Cafe - DEMO,food,35.0,JPY,TEST-ACCT-****-4821,contactless_card,Demo Station East,approved,True
+TXN-00119,SYNTH-USER-001,2026-10-23 21:21:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,153.98,JPY,TEST-ACCT-****-4821,online,Demo Mall,approved,True
+TXN-00051,SYNTH-USER-001,2026-10-23 22:02:00,Asia/Tokyo,debit,Metro Cafe - DEMO,food,65.17,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00069,SYNTH-USER-001,2026-10-24 13:27:00,Asia/Tokyo,debit,Demo Fuel Station,transport,63.49,JPY,TEST-ACCT-****-4821,online,Demo Station East,approved,True
+TXN-00028,SYNTH-USER-001,2026-10-25 01:29:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,17.73,JPY,TEST-ACCT-****-4821,contactless_card,Demo Ward North,approved,True
+TXN-00090,SYNTH-USER-001,2026-10-27 02:00:00,Asia/Tokyo,debit,Demo Rail Transit,transport,175.49,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Station East,approved,True
+TXN-00019,SYNTH-USER-001,2026-10-27 12:15:00,Asia/Tokyo,debit,Kita Market - DEMO,groceries,104.07,JPY,TEST-ACCT-****-4821,contactless_card,Demo Ward North,approved,True
+TXN-00100,SYNTH-USER-001,2026-10-27 12:38:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,86.76,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,reversed,True
+TXN-00044,SYNTH-USER-001,2026-10-27 14:23:00,Asia/Tokyo,credit,Kita Market - DEMO,groceries,160.25,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Ward North,approved,True
+TXN-00083,SYNTH-USER-001,2026-10-29 00:11:00,Asia/Tokyo,debit,Demo Fuel Station,transport,144.52,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Mall,approved,True
+TXN-00072,SYNTH-USER-001,2026-10-30 02:48:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,171.44,JPY,TEST-ACCT-****-4821,online,Demo Mall,approved,True
+TXN-00023,SYNTH-USER-001,2026-10-30 03:01:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,5.76,JPY,TEST-ACCT-****-4821,contactless_card,Demo Station East,approved,True
+TXN-00004,SYNTH-USER-001,2026-10-30 07:17:00,Asia/Tokyo,debit,Demo Rail Transit,transport,138.49,JPY,TEST-ACCT-****-4821,contactless_card,Demo Ward North,approved,True
+TXN-00087,SYNTH-USER-001,2026-10-30 15:27:00,Asia/Tokyo,debit,Utility Demo Services,utilities,84.13,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Mall,approved,True
+TXN-00068,SYNTH-USER-001,2026-10-31 07:19:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,171.83,JPY,TEST-ACCT-****-4821,online,Demo Station East,approved,True
+TXN-00005,SYNTH-USER-001,2026-10-31 22:54:00,Asia/Tokyo,debit,Utility Demo Services,utilities,146.15,JPY,TEST-ACCT-****-4821,online,Demo Ward North,reversed,True
+TXN-00006,SYNTH-USER-001,2026-11-02 14:05:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,113.05,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Station East,approved,True
+TXN-00066,SYNTH-USER-001,2026-11-02 23:44:00,Asia/Tokyo,debit,Demo Rail Transit,transport,15.77,JPY,TEST-ACCT-****-4821,online,Demo Mall,approved,True
+TXN-00050,SYNTH-USER-001,2026-11-04 09:43:00,Asia/Tokyo,credit,Utility Demo Services,utilities,101.51,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Station East,approved,True
+TXN-00085,SYNTH-USER-001,2026-11-04 23:31:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,117.86,JPY,TEST-ACCT-****-4821,online,Online / no physical location,approved,True
+TXN-00113,SYNTH-USER-001,2026-11-05 16:21:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,54.14,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00067,SYNTH-USER-001,2026-11-05 18:03:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,72.85,JPY,TEST-ACCT-****-4821,contactless_card,Online / no physical location,approved,True
+TXN-00078,SYNTH-USER-001,2026-11-06 20:42:00,Asia/Tokyo,debit,Utility Demo Services,utilities,118.14,JPY,TEST-ACCT-****-4821,contactless_card,Online / no physical location,approved,True
+TXN-00016,SYNTH-USER-001,2026-11-07 09:10:00,Asia/Tokyo,debit,Demo Fuel Station,transport,131.23,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Station East,approved,True
+TXN-00104,SYNTH-USER-001,2026-11-07 11:40:00,Asia/Tokyo,credit,Demo Fuel Station,transport,321.41,JPY,TEST-ACCT-****-4821,online,Demo Mall,approved,True
+TXN-00038,SYNTH-USER-001,2026-11-07 16:53:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,177.76,JPY,TEST-ACCT-****-4821,contactless_card,Demo Mall,approved,True
+TXN-00095,SYNTH-USER-001,2026-11-08 01:19:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,113.49,JPY,TEST-ACCT-****-4821,contactless_card,Demo Station East,approved,True
+TXN-00114,SYNTH-USER-001,2026-11-08 09:34:00,Asia/Tokyo,debit,Demo Fuel Station,transport,101.36,JPY,TEST-ACCT-****-4821,online,Online / no physical location,approved,True
+TXN-00097,SYNTH-USER-001,2026-11-08 17:44:00,Asia/Tokyo,debit,Demo Fuel Station,transport,45.12,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00008,SYNTH-USER-001,2026-11-08 23:40:00,Asia/Tokyo,debit,Utility Demo Services,utilities,66.85,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Ward North,approved,True
+TXN-00031,SYNTH-USER-001,2026-11-09 02:18:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,132.7,JPY,TEST-ACCT-****-4821,online,Demo Station East,approved,True
+TXN-00118,SYNTH-USER-001,2026-11-09 06:00:00,Asia/Tokyo,debit,Demo Rail Transit,transport,119.41,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Ward North,approved,True
+TXN-00073,SYNTH-USER-001,2026-11-10 10:01:00,Asia/Tokyo,credit,Kita Market - DEMO,groceries,246.98,JPY,TEST-ACCT-****-4821,contactless_card,Demo Ward North,approved,True
+TXN-00048,SYNTH-USER-001,2026-11-10 10:14:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,85.28,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Station East,approved,True
+TXN-00112,SYNTH-USER-001,2026-11-10 14:15:00,Asia/Tokyo,debit,Demo Fuel Station,transport,71.82,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Ward North,approved,True
+TXN-00116,SYNTH-USER-001,2026-11-10 15:45:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,120.98,JPY,TEST-ACCT-****-4821,chip_and_pin,Online / no physical location,reversed,True
+TXN-00030,SYNTH-USER-001,2026-11-11 08:13:00,Asia/Tokyo,credit,Online Store DEMO,ecommerce,132.08,JPY,TEST-ACCT-****-4821,contactless_card,Online / no physical location,approved,True
+TXN-00089,SYNTH-USER-001,2026-11-11 14:17:00,Asia/Tokyo,credit,Sakura Books - DEMO,retail,546.23,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Station East,approved,True
+TXN-00109,SYNTH-USER-001,2026-11-11 15:07:00,Asia/Tokyo,credit,Kita Market - DEMO,groceries,407.5,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Station East,approved,True
+TXN-00101,SYNTH-USER-001,2026-11-12 23:34:00,Asia/Tokyo,debit,Demo Fuel Station,transport,109.46,JPY,TEST-ACCT-****-4821,online,Demo Mall,approved,True
+TXN-00037,SYNTH-USER-001,2026-11-13 11:16:00,Asia/Tokyo,credit,Demo Rail Transit,transport,576.14,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Mall,approved,True
+TXN-00033,SYNTH-USER-001,2026-11-13 15:05:00,Asia/Tokyo,debit,Demo Rail Transit,transport,16.43,JPY,TEST-ACCT-****-4821,chip_and_pin,Online / no physical location,approved,True
+TXN-00052,SYNTH-USER-001,2026-11-13 22:07:00,Asia/Tokyo,credit,Online Store DEMO,ecommerce,147.85,JPY,TEST-ACCT-****-4821,contactless_card,Online / no physical location,approved,True
+TXN-00080,SYNTH-USER-001,2026-11-14 19:41:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,165.89,JPY,TEST-ACCT-****-4821,online,Online / no physical location,approved,True
+TXN-00053,SYNTH-USER-001,2026-11-16 05:43:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,16.78,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Mall,approved,True
+TXN-00029,SYNTH-USER-001,2026-11-16 10:53:00,Asia/Tokyo,credit,Kita Market - DEMO,groceries,604.35,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Station East,approved,True
+TXN-00002,SYNTH-USER-001,2026-11-16 19:05:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,20.94,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Ward North,approved,True
+TXN-00106,SYNTH-USER-001,2026-11-17 05:02:00,Asia/Tokyo,debit,Demo Fuel Station,transport,48.8,JPY,TEST-ACCT-****-4821,contactless_card,Online / no physical location,approved,True
+TXN-00055,SYNTH-USER-001,2026-11-17 14:08:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,169.53,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Mall,approved,True
+TXN-00045,SYNTH-USER-001,2026-11-18 01:56:00,Asia/Tokyo,credit,Online Store DEMO,ecommerce,494.68,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Station East,reversed,True
+TXN-00011,SYNTH-USER-001,2026-11-18 16:56:00,Asia/Tokyo,debit,Utility Demo Services,utilities,92.12,JPY,TEST-ACCT-****-4821,online,Demo Station East,approved,True
+TXN-00034,SYNTH-USER-001,2026-11-18 21:15:00,Asia/Tokyo,debit,Kita Market - DEMO,groceries,78.07,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Mall,approved,True
+TXN-00093,SYNTH-USER-001,2026-11-19 12:40:00,Asia/Tokyo,debit,Kita Market - DEMO,groceries,146.86,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Ward North,declined,True
+TXN-00021,SYNTH-USER-001,2026-11-22 01:27:00,Asia/Tokyo,credit,Central Pharmacy - DEMO,health_retail,498.26,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Mall,approved,True
+TXN-00060,SYNTH-USER-001,2026-11-24 00:36:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,71.89,JPY,TEST-ACCT-****-4821,online,Demo Station East,approved,True
+TXN-00001,SYNTH-USER-001,2026-11-24 20:07:00,Asia/Tokyo,debit,Kita Market - DEMO,groceries,47.48,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Ward North,approved,True
+TXN-00111,SYNTH-USER-001,2026-11-25 13:53:00,Asia/Tokyo,debit,Demo Rail Transit,transport,130.26,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00026,SYNTH-USER-001,2026-11-26 12:27:00,Asia/Tokyo,debit,Utility Demo Services,utilities,86.46,JPY,TEST-ACCT-****-4821,contactless_card,Demo Ward North,approved,True
+TXN-00049,SYNTH-USER-001,2026-11-26 14:12:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,156.19,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Mall,approved,True
+TXN-00058,SYNTH-USER-001,2026-11-26 22:40:00,Asia/Tokyo,debit,Utility Demo Services,utilities,171.58,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Mall,approved,True
+TXN-00022,SYNTH-USER-001,2026-11-27 14:41:00,Asia/Tokyo,debit,Utility Demo Services,utilities,95.33,JPY,TEST-ACCT-****-4821,contactless_card,Demo Station East,approved,True
+TXN-00057,SYNTH-USER-001,2026-11-27 22:13:00,Asia/Tokyo,debit,Demo Fuel Station,transport,172.95,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Ward North,approved,True
+TXN-00014,SYNTH-USER-001,2026-11-28 08:27:00,Asia/Tokyo,debit,Metro Cafe - DEMO,food,109.08,JPY,TEST-ACCT-****-4821,online,Demo Mall,reversed,True
+TXN-00061,SYNTH-USER-001,2026-11-28 23:00:00,Asia/Tokyo,debit,Metro Cafe - DEMO,food,42.91,JPY,TEST-ACCT-****-4821,online,Demo Ward North,approved,True
+TXN-00043,SYNTH-USER-001,2026-11-29 06:57:00,Asia/Tokyo,debit,Demo Rail Transit,transport,150.97,JPY,TEST-ACCT-****-4821,chip_and_pin,Online / no physical location,approved,True
+TXN-00084,SYNTH-USER-001,2026-11-30 03:56:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,95.17,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Ward North,approved,True
+TXN-00065,SYNTH-USER-001,2026-12-01 04:18:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,60.61,JPY,TEST-ACCT-****-4821,contactless_card,Demo Station East,approved,True
+TXN-00035,SYNTH-USER-001,2026-12-01 09:20:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,27.47,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
+TXN-00003,SYNTH-USER-001,2026-12-01 09:41:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,107.92,JPY,TEST-ACCT-****-4821,contactless_card,Demo Station East,approved,True
+TXN-00063,SYNTH-USER-001,2026-12-01 16:57:00,Asia/Tokyo,debit,Online Store DEMO,ecommerce,100.65,JPY,TEST-ACCT-****-4821,chip_and_pin,Online / no physical location,approved,True
+TXN-00088,SYNTH-USER-001,2026-12-01 20:12:00,Asia/Tokyo,debit,Utility Demo Services,utilities,98.54,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Station East,approved,True
+TXN-00025,SYNTH-USER-001,2026-12-02 00:59:00,Asia/Tokyo,debit,Demo Fuel Station,transport,87.51,JPY,TEST-ACCT-****-4821,online,Demo Station East,approved,True
+TXN-00027,SYNTH-USER-001,2026-12-02 10:21:00,Asia/Tokyo,debit,Metro Cafe - DEMO,food,37.88,JPY,TEST-ACCT-****-4821,online,Demo Station East,approved,True
+TXN-00081,SYNTH-USER-001,2026-12-02 16:37:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,47.58,JPY,TEST-ACCT-****-4821,contactless_card,Demo Mall,approved,True
+TXN-00047,SYNTH-USER-001,2026-12-03 00:51:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,142.68,JPY,TEST-ACCT-****-4821,contactless_card,Online / no physical location,approved,True
+TXN-00064,SYNTH-USER-001,2026-12-04 10:15:00,Asia/Tokyo,debit,Sakura Books - DEMO,retail,95.99,JPY,TEST-ACCT-****-4821,chip_and_pin,Demo Mall,approved,True
+TXN-00036,SYNTH-USER-001,2026-12-04 10:59:00,Asia/Tokyo,debit,Metro Cafe - DEMO,food,113.51,JPY,TEST-ACCT-****-4821,contactless_card,Demo Ward North,approved,True
+TXN-00091,SYNTH-USER-001,2026-12-04 12:31:00,Asia/Tokyo,debit,Metro Cafe - DEMO,food,105.25,JPY,TEST-ACCT-****-4821,online,Online / no physical location,approved,True
+TXN-00103,SYNTH-USER-001,2026-12-04 19:11:00,Asia/Tokyo,debit,Demo Fuel Station,transport,82.11,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Station East,declined,True
+TXN-00120,SYNTH-USER-001,2026-12-05 02:31:00,Asia/Tokyo,debit,Kita Market - DEMO,groceries,45.7,JPY,TEST-ACCT-****-4821,mobile_wallet,Demo Station East,approved,True
+TXN-00108,SYNTH-USER-001,2026-12-05 03:03:00,Asia/Tokyo,debit,Central Pharmacy - DEMO,health_retail,27.49,JPY,TEST-ACCT-****-4821,mobile_wallet,Online / no physical location,approved,True
