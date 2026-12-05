@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Software Factory</title>
+<style>
+:root{--bg:#0b0d13;--card:#12151e;--line:#222736;--txt:#e7eaf2;--mut:#7c859b;--dim:#566078;--ok:#47d98a;--run:#ffb547;--bad:#ff6b6b;--hum:#a78bfa;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--txt);font:14px system-ui,-apple-system,sans-serif;display:flex;flex-direction:column}
+header{padding:18px 28px 0}
+.top{display:flex;align-items:baseline;justify-content:space-between}
+.top h1{margin:0;font-size:18px;font-weight:600}.top h1 span{color:var(--mut);font-weight:400}
+.meta{font:12px var(--mono);color:var(--mut)}.meta i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ok);margin-right:6px}
+.tabs{display:flex;gap:22px;margin-top:16px;border-bottom:1px solid var(--line)}
+.tab{background:none;border:none;color:var(--mut);padding:8px 0;font-size:13px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab.on{color:var(--txt);border-bottom-color:var(--hum)}
+.cnt{background:var(--bad);color:#fff;border-radius:9px;padding:0 7px;font:700 11px var(--mono);margin-left:6px}
+main{flex:1;min-height:0;overflow:auto;padding:18px 28px}
+.view{display:none}
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(235px,1fr);gap:18px;min-height:100%}
+.ch{display:flex;gap:8px;align-items:baseline;padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.ch b{font-size:13px}.ch b.hb{color:var(--hum)}.ch small{font:11px var(--mono);color:var(--dim)}.ch .n{margin-left:auto;font:11px var(--mono);color:var(--mut)}
+.empty{color:var(--dim)}
+.c{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:12px;margin-bottom:12px;cursor:pointer}
+.c:hover{border-color:#3a4260}
+.c.human{border-color:var(--hum);box-shadow:0 0 14px rgba(167,139,250,.25)}
+.c .id{font:12px var(--mono);color:var(--mut)}
+.c .yc{float:right;font:700 10px var(--mono);letter-spacing:.1em;color:var(--hum)}
+.c .desc{margin:8px 0;line-height:1.4}
+.c .br{font:11px var(--mono);color:var(--dim);word-break:break-all}
+.c .now{font-size:12px;color:var(--mut);margin-top:8px;line-height:1.4}
+.rv{display:flex;gap:6px;align-items:center;margin-top:8px;font:11px var(--mono);color:var(--dim)}
+.pill{padding:2px 9px;border-radius:5px;background:#1c2230;color:var(--dim)}
+.pill.pass{background:#12301f;color:var(--ok)}.pill.fail{background:#3a1a1c;color:var(--bad)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--run);margin-right:6px;animation:p 1.2s infinite}
+@keyframes p{50%{opacity:.3}}
+.tag{font:11px var(--mono);margin-top:8px}.tag.ok{color:var(--ok)}.tag.bad{color:var(--bad)}.tag.mut{color:var(--mut)}
+.btn{background:#1a1f2c;color:var(--txt);border:1px solid var(--line);border-radius:7px;padding:6px 12px;font-size:12px;cursor:pointer}
+.btn:hover{border-color:var(--hum)}.btn.ok{background:#12301f;border-color:#1f5a38;color:var(--ok)}.btn.pri{background:var(--hum);border-color:var(--hum);color:#10091f;font-weight:700}
+.btn:disabled{opacity:.5}
+.row{display:flex;gap:8px;margin-top:10px}
+footer{border-top:1px solid var(--line);padding:12px 28px;background:#0d1017}
+footer .box{display:flex;gap:12px;align-items:flex-start}
+textarea{flex:1;background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:10px;font:14px system-ui;resize:vertical}
+.opts{font-size:12px;color:var(--mut);margin-top:8px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.chip{display:inline-block;background:#1a1f2c;border:1px solid var(--line);border-radius:12px;padding:2px 10px;margin-right:6px;font-size:12px}
+.chip b{cursor:pointer;margin-left:6px;color:var(--bad)}
+.err-text{color:var(--bad);font-size:12px;margin-top:6px}
+.er{border-left:4px solid var(--run);background:var(--card);border-radius:6px;padding:10px 14px;margin-bottom:10px}
+.er.fixed{border-color:var(--ok)}.er.not-fixed,.er.open{border-color:var(--bad)}
+.er .pl{font-size:15px;margin:4px 0}.er small{display:block;color:var(--dim);font:11px var(--mono);word-break:break-all}
+.badge{display:inline-block;font:700 10px var(--mono);padding:2px 8px;border-radius:9px;margin-right:8px;background:var(--run);color:#1a1200}
+.fixed .badge{background:var(--ok);color:#06210f}.not-fixed .badge,.open .badge{background:var(--bad);color:#2a0806}
+.sumbar{display:flex;gap:16px;align-items:center;margin-bottom:14px;color:var(--mut);font-size:13px}
+select{background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:6px;padding:5px 8px}
+.up{display:flex;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}
+.up .tm{font:11px var(--mono);color:var(--dim);white-space:nowrap}.up .jb{font:11px var(--mono);color:var(--hum);white-space:nowrap}
+#drawer{position:fixed;top:0;right:0;width:580px;max-width:100%;height:100%;background:#0e1118;border-left:1px solid var(--line);transform:translateX(100%);transition:transform .2s;display:flex;flex-direction:column;z-index:20}
+#drawer.open{transform:none}
+.dh{display:flex;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.dh .x{background:none;border:none;color:var(--mut);font-size:24px;cursor:pointer}
+.dt{font-size:16px;margin:4px 0}.db{flex:1;overflow:auto;padding:16px 20px}
+.hbox{border:1px solid var(--hum);background:#15112a;border-radius:10px;padding:14px;margin-bottom:14px}
+details{border:1px solid var(--line);border-radius:8px;margin-bottom:10px;background:var(--card)}
+summary{padding:10px 12px;cursor:pointer;font-size:13px}
+.sb{padding:0 12px 12px;font-size:13px}
+pre{background:var(--bg);border-radius:6px;padding:10px;font:11px/1.5 var(--mono);white-space:pre-wrap;word-break:break-word;margin:0;max-height:260px;overflow:auto}
+.ln{padding:4px 0;border-bottom:1px solid var(--line)}.ln:last-child{border:none}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.mut{color:var(--mut)}
+iframe{width:100%;height:340px;border:1px solid var(--line);border-radius:8px;background:#fff;margin-top:8px}
+.dl{display:block;white-space:pre}.dl.add{color:var(--ok);background:#0f2318}.dl.del{color:var(--bad);background:#2a1114}.dl.hunk{color:var(--hum)}
+a{color:var(--hum)}
+</style></head><body>
+<header>
+  <div class="top"><h1>Software factory <span>· from idea to live, monitored app</span></h1>
+    <div class="meta"><i></i>jobs/ · <span id="clock"></span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="board" onclick="showTab('board')">Board</button>
+    <button class="tab" data-t="errors" onclick="showTab('errors')">Errors Encountered<span class="cnt" id="errCnt" style="display:none"></span></button>
+    <button class="tab" data-t="updates" onclick="showTab('updates')">Updates</button>
+  </div>
+</header>
+<main>
+  <div class="view" id="v-board"><div class="board" id="board"></div></div>
+  <div class="view" id="v-errors">
+    <div class="sumbar"><span id="errSum"></span>
+      <select id="errFilter" onchange="renderErrors()"><option value="">All jobs</option></select>
+      <a href="/api/errors" target="_blank">Download errors (JSON)</a></div>
+    <div id="errList"></div></div>
+  <div class="view" id="v-updates"><div id="upList"></div></div>
+</main>
+<footer>
+  <div class="box"><textarea id="prompt" rows="2" placeholder="Describe the software you want built…"></textarea>
+    <button class="btn pri" id="startBtn" onclick="startJob()">Start job</button></div>
+  <div class="opts">
+    <span><button class="btn" onclick="document.getElementById('fileInput').click()">+ Attach files</button>
+      <input type="file" id="fileInput" multiple style="display:none"></span>
+    <span id="flist"></span>
+    <label><input type="checkbox" id="optApprove" checked> Ask me to approve the plan</label>
+    <label><input type="checkbox" id="optBreak"> Demo: break the first build on purpose</label>
+    <a href="#" onclick="useExample();return false">Try example idea</a>
+    <span class="err-text" id="formErr"></span></div>
+</footer>
+
+<aside id="drawer">
+  <div class="dh"><div><div class="mut sm" id="dId" style="font:12px var(--mono)"></div><div class="dt" id="dTitle"></div>
+    <div style="font:11px var(--mono);color:var(--dim)" id="dBranch"></div></div>
+    <button class="x" onclick="closeDrawer()">×</button></div>
+  <div class="db">
+    <div class="hbox" id="dHuman" style="display:none">
+      <b style="color:var(--hum)">Your call</b>
+      <p id="dReason" style="margin:8px 0"></p>
+      <div id="dDecide"><button class="btn ok" id="dApprove" onclick="decide(openId,'approve')">Approve</button></div>
+      <div id="dReworkBox" style="margin-top:10px">
+        <textarea id="dNote" rows="2" placeholder="Rework: tell the factory what to change"></textarea>
+        <div class="row"><button class="btn" onclick="rework()">Send back for rework</button></div></div>
+      <div id="dRerun" style="display:none"><button class="btn ok" onclick="rerun(openId)">Re-run this job</button></div>
+      <div class="err-text" id="dErr"></div>
+    </div>
+    <div id="dPrevWrap" style="display:none;margin-bottom:12px"><div id="dLinks" style="font-size:13px"></div><iframe id="dFrame"></iframe></div>
+    <div id="dBody"></div>
+  </div>
+</aside>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+let cfg={fast:"",strong:""},jobs=[],openId=null,tab="board",files=[],errs=[],ups=[],openSecs=new Set(["now","errors"]),diffHtml="",frameSrc="";
+const COLS=[
+ {k:"triage",l:"Triage",a:()=>"triage-agent · "+cfg.fast},
+ {k:"spec",l:"Spec & Plan",a:()=>"spec-writer · "+cfg.fast},
+ {k:"build",l:"Sandbox Build",a:()=>"builder · "+cfg.strong},
+ {k:"verify",l:"Verify",a:()=>"browser tests · fixer"},
+ {k:"review",l:"Review & Fix",a:()=>"sec · ux · ui · code"},
+ {k:"deploy",l:"Deploy",a:()=>"deployer"},
+ {k:"live",l:"Live & Monitored",a:()=>"monitor"},
+ {k:"human",l:"Needs you",a:()=>"approve · rework"}];
+const EXAMPLE="BenefitsPass: a consent-based identity and eligibility verification web app inspired by YC's 'Plaid for Government Benefits'. A user clicks 'Connect' on 4 simulated sources (bank, tax record, ID, utility bill), each loading fake sample data, producing a reusable verified pass with claims like income band, address, and household size. The user then applies to a housing program and a medical-aid program; each application form is auto-filled with only the claims that program needs, with a consent checkbox. A consent log lists every share and has a revoke button. All data is fake and clearly labeled simulated.";
+const colOf=j=>["needs_human","failed","interrupted"].includes(j.status)?"human":j.stage;
+function useExample(){$("prompt").value=EXAMPLE}
+function showTab(t){tab=t;document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.t===t));["board","errors","updates"].forEach(n=>$("v-"+n).style.display=n===t?"block":"none");if(t==="errors")renderErrors();if(t==="updates")renderUpdates()}
+
+function cardHtml(j){
+  const hum=colOf(j)==="human",k=j.human&&j.human.kind;
+  const rv=j.reviews.map(r=>`<div class="rv"><span>R${r.round}</span>${["sec","ux","ui","code"].map(x=>`<span class="pill ${r[x]||""}">${x}</span>`).join("")}</div>`).join("");
+  const run=j.status==="running"?'<span class="dot"></span>':"";
+  let extra="";
+  if(j.stage==="live"&&j.monitor)extra+=`<div class="tag ${j.monitor==="healthy"?"ok":j.monitor==="unhealthy"?"bad":"mut"}">● ${esc(j.monitor)} · ${j.checks} checks</div>`;
+  if(j.errors)extra+=`<div class="tag ${j.open_errors?"bad":"ok"}">${j.open_errors?"⚠ "+j.open_errors+" open · ":"✓ "}${j.errors} error${j.errors>1?"s":""} recorded</div>`;
+  let btns="";
+  if(hum&&k&&k!=="failed")btns=`<div class="row"><button class="btn ok" onclick="event.stopPropagation();decide('${j.id}','approve')">Approve</button><button class="btn" onclick="event.stopPropagation();openDrawer('${j.id}',true)">Rework…</button></div>`;
+  if(hum&&(!k||k==="failed"))btns=`<div class="row"><button class="btn ok" onclick="event.stopPropagation();rerun('${j.id}')">Re-run</button></div>`;
+  return `<div class="c ${hum?"human":""}" onclick="openDrawer('${j.id}')">${hum?'<span class="yc">YOUR CALL</span>':""}<div class="id">${j.id} · ${esc(j.slug)}</div><div class="desc">${esc(j.title)}</div><div class="br">${esc(j.branch)}</div>${rv}<div class="now">${run}${esc(hum&&j.human?j.human.reason:j.now)}</div>${extra}${btns}</div>`;
+}
+function renderBoard(){
+  $("board").innerHTML=COLS.map(c=>{const l=jobs.filter(j=>colOf(j)===c.k);
+    return `<div class="col"><div class="ch"><b class="${c.k==="human"?"hb":""}">${c.l}</b><small>${esc(c.a())}</small><span class="n">${l.length||""}</span></div>${l.map(cardHtml).join("")||'<div class="empty">—</div>'}</div>`}).join("");
+}
+
+function renderErrors(){
+  const sel=$("errFilter"),cur=sel.value,ids=[...new Set(errs.map(e=>e.job))];
+  sel.innerHTML='<option value="">All jobs</option>'+ids.map(i=>`<option value="${i}" ${i===cur?"selected":""}>Job ${i}</option>`).join("");
+  const list=errs.filter(e=>!sel.value||e.job===sel.value),fixed=list.filter(e=>e.status==="fixed").length;
+  $("errSum").textContent=list.length?`${list.length} found · ${fixed} fixed · ${list.length-fixed} not fixed or still open`:"No errors so far.";
+  $("errList").innerHTML=list.map(errHtml).join("")||'<div class="mut">No errors so far.</div>';
+}
+const BADGE={fixing:"FIXING",fixed:"FIXED","not fixed":"NOT FIXED",open:"OPEN"};
+function errHtml(e){return `<div class="er ${e.status.replace(" ","-")}"><span class="badge">${BADGE[e.status]||e.status}</span><span class="mut" style="font-size:12px">${e.job?"Job "+e.job+" · ":""}${esc(e.stage)} · ${new Date(e.at*1000).toLocaleTimeString()}</span><div class="pl">${esc(e.plain)}</div><small>${esc(e.technical)}</small></div>`}
+function renderUpdates(){$("upList").innerHTML=ups.map(u=>`<div class="up"><span class="tm">${new Date(u.at*1000).toLocaleTimeString()}</span><span class="jb">${u.job}·${esc(u.slug)}</span><span>${esc(u.text)}</span></div>`).join("")||'<div class="mut">Nothing yet. Start a job below.</div>'}
+
+function tog(k,o){o?openSecs.add(k):openSecs.delete(k)}
+function sec(k,title,html){return `<details ${openSecs.has(k)?"open":""} ontoggle="tog('${k}',this.open)"><summary>${title}</summary><div class="sb">${html}</div></details>`}
+async function openDrawer(id,focus){openId=id;frameSrc="";diffHtml="";$("dFrame").removeAttribute("src");$("drawer").classList.add("open");await tickDrawer();if(focus)$("dNote").focus()}
+function closeDrawer(){openId=null;$("drawer").classList.remove("open")}
+async function tickDrawer(){if(!openId)return;try{const r=await fetch("/api/jobs/"+openId);if(r.ok)renderDrawer(await r.json())}catch(e){}}
+async function loadDiff(){try{const j=await (await fetch(`/api/jobs/${openId}/diff`)).json();diffHtml=!j.diff?'<span class="mut">No fixes yet. The diff appears when the fixer changes the code.</span>':`<div style="font:11px/1.45 var(--mono);overflow:auto;background:var(--bg);padding:8px;border-radius:6px">${j.diff.split("\n").map(l=>`<span class="dl ${l.startsWith("+")&&!l.startsWith("+++")?"add":l.startsWith("-")&&!l.startsWith("---")?"del":l.startsWith("@@")?"hunk":""}">${esc(l)||" "}</span>`).join("")}</div>`}catch(e){}}
+
+function renderDrawer(p){
+  $("dId").textContent="job "+p.id+" · "+p.stage+" · "+p.status;$("dTitle").textContent=p.title;$("dBranch").textContent=p.branch;
+  const h=p.human,hb=$("dHuman");
+  if(h){hb.style.display="block";$("dReason").textContent=h.reason;
+    const f=h.kind==="failed";$("dDecide").style.display=f?"none":"block";$("dReworkBox").style.display=f?"none":"block";$("dRerun").style.display=f?"block":"none";
+    $("dApprove").textContent=h.kind==="plan"?"Approve plan & build":h.kind==="blocked"?"Build anyway":"Ship anyway"}
+  else hb.style.display="none";
+  if(p.has_app){$("dPrevWrap").style.display="block";const src=`/sandbox/${p.id}?v=${p.app_version}`;if(frameSrc!==src){frameSrc=src;$("dFrame").src=src}
+    $("dLinks").innerHTML=(p.deploy?`<a href="${p.deploy.url}" target="_blank">Open live app</a> · `:"")+`<a href="/sandbox/${p.id}" target="_blank">Sandbox build</a> · <a href="/files/${p.id}/screenshot.png" target="_blank">Test screenshot</a>`}
+  if(openSecs.has("diff")&&p.app_version>=1)loadDiff();
+  const upd=p.updates.slice().reverse().map(u=>`<div class="ln"><span class="mut" style="font:11px var(--mono)">${u.t}s</span> ${esc(u.text)}</div>`).join("");
+  const ver=p.verify.rounds.map(r=>`<div class="ln"><b class="${r.passed?"ok":"bad"}">Attempt ${r.attempt}: ${r.passed?"passed":"failed"}</b>${r.checks.map(c=>`<div>${c.ok?'<span class="ok">✓</span>':'<span class="bad">✗</span>'} ${esc(c.name)}${c.ok||!c.detail?"":` <span class="mut">— ${esc(c.detail)}</span>`}</div>`).join("")}</div>`).join("")||'<span class="mut">Not started yet.</span>';
+  const rev=p.review.rounds.map(r=>`<div class="ln"><b>Round ${r.round}</b>${Object.entries(r.results).map(([k,v])=>`<div><span class="pill ${v.verdict}">${k}</span> ${v.findings.length?"":'<span class="ok">no problems</span>'}${v.findings.map(f=>`<div class="mut" style="margin-left:14px">[${esc(f.severity)}] ${esc(f.issue)}</div>`).join("")}</div>`).join("")}</div>`).join("")||'<span class="mut">Not started yet.</span>';
+  const mon=p.deploy?`<div>Status: <b>${esc(p.monitor.status)}</b></div>`+p.monitor.checks.slice(-8).reverse().map(c=>`<div class="ln">${c.ok?'<span class="ok">✓</span>':'<span class="bad">✗</span>'} ${new Date(c.at*1000).toLocaleTimeString()} ${esc(c.detail)}</div>`).join(""):'<span class="mut">Starts after deploy.</span>';
+  const tests=(p.tests||[]).map((s,i)=>`${i+1}. ${s.action} ${s.selector||""} ${s.value||s.text||""}`).join("\n")||"Not written yet.";
+  const logt=p.log.slice(-40).map(e=>`[${e.t}s] ${e.agent} ▸ ${e.status} ${e.text.slice(0,120).replace(/\n/g," ")}`).join("\n");
+  $("dBody").innerHTML=
+    sec("now","What's happening",upd)+
+    sec("errors",`Errors encountered (this job: ${p.errors.length})`,p.errors.slice().reverse().map(errHtml).join("")||'<span class="mut">No errors so far.</span>')+
+    sec("brief","Brief and plan",`<pre>${esc(p.spec||"Not written yet.")}</pre><div style="margin-top:8px">${p.plan.map((x,i)=>`${i+1}. ${esc(x)}`).join("<br>")}</div>`)+
+    sec("tests","Tests the app must pass",`<pre>${esc(tests)}</pre>`)+
+    sec("verify","Automatic checks",ver)+
+    sec("review","Reviewer findings",rev)+
+    sec("monitor","Live monitoring",mon)+
+    sec("diff","What the fixer changed",diffHtml||'<span class="mut">Loading…</span>')+
+    sec("stats","Numbers",`AI calls: ${p.stats.ai_calls} · Tokens: ${p.stats.tokens} · Fix attempts: ${p.stats.fix_attempts} · Errors found: ${p.stats.errors_found} · Fixed: ${p.stats.errors_fixed}`)+
+    sec("log","Technical log",`<pre>${esc(logt)}</pre>`);
+}
+
+async function api(url,body){const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body||{})});let j={};try{j=await r.json()}catch(e){}return{ok:r.ok,j}}
+async function decide(id,action,note){const r=await api(`/api/jobs/${id}/decision`,{action,note});if(!r.ok)$("dErr").textContent=r.j.error||"Could not send.";else $("dErr").textContent="";tick()}
+async function rework(){const n=$("dNote").value.trim();if(!n){$("dErr").textContent="Say what to change first.";return}await decide(openId,"rework",n);$("dNote").value=""}
+async function rerun(id){await api(`/api/jobs/${id}/rerun`);tick()}
+
+const fin=$("fileInput");fin.onchange=()=>{addFiles(fin.files);fin.value=""};
+document.body.addEventListener("dragover",e=>e.preventDefault());
+document.body.addEventListener("drop",e=>{e.preventDefault();addFiles(e.dataTransfer.files)});
+function addFiles(list){for(const f of list){if(files.length>=5)break;
+  if(!/\.(txt|md|csv|json|html|css|js|ts|py|xml|ya?ml|log)$/i.test(f.name)){$("formErr").textContent="Skipped "+f.name+": text files only.";continue}
+  if(f.size>300000){$("formErr").textContent="Skipped "+f.name+": too large.";continue}
+  const r=new FileReader();r.onload=()=>{files.push({name:f.name,content:r.result});renderFiles()};r.readAsText(f)}}
+function renderFiles(){$("flist").innerHTML=files.map((f,i)=>`<span class="chip">${esc(f.name)}<b onclick="files.splice(${i},1);renderFiles()">×</b></span>`).join("")}
+async function startJob(){
+  const prompt=$("prompt").value.trim();
+  if(!prompt){$("formErr").textContent="Describe the software you want first.";return}
+  $("formErr").textContent="";$("startBtn").disabled=true;
+  try{const r=await api("/api/jobs",{prompt,files,approve_plan:$("optApprove").checked,demo_break:$("optBreak").checked});
+    if(!r.ok){$("formErr").textContent=r.j.error||"Something went wrong.";return}
+    $("prompt").value="";files=[];renderFiles();showTab("board");await tick();openDrawer(r.j.id)}
+  catch(e){$("formErr").textContent="Could not reach the factory server. Is server.py running?"}
+  finally{$("startBtn").disabled=false}
+}
+
+async function tick(){
+  $("clock").textContent=new Date().toLocaleTimeString();
+  try{jobs=await (await fetch("/api/jobs")).json();renderBoard()}catch(e){}
+  try{errs=await (await fetch("/api/errors")).json();const c=$("errCnt");c.style.display=errs.length?"inline":"none";c.textContent=errs.length;if(tab==="errors")renderErrors()}catch(e){}
+  if(tab==="updates"){try{ups=await (await fetch("/api/updates")).json();renderUpdates()}catch(e){}}
+  tickDrawer();
+}
+fetch("/api/config").then(r=>r.json()).then(c=>{cfg=c;renderBoard()}).catch(()=>{});
+showTab("board");setInterval(tick,1500);tick();
+</script></body></html>

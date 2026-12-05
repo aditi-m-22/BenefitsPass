@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BenefitsPass</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f8fb;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #007bff;
+        }
+        button {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            margin: 5px 0;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:disabled {
+            background-color: #ccc;
+        }
+        #simulated-data-badge {
+            background-color: #e7f3ff;
+            color: #007bff;
+            padding: 5px 10px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .claim {
+            margin: 10px 0;
+        }
+        .consent-log {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>BenefitsPass</h1>
+        <div id="simulated-data-badge">Simulated data</div>
+        <div>
+            <button id="connect-bank">Connect Bank</button>
+            <button id="connect-tax">Connect Tax Record</button>
+            <button id="connect-id">Connect ID</button>
+            <button id="connect-utility">Connect Utility Bill</button>
+        </div>
+        <div class="claim" id="claim-income-band">Income Band: N/A</div>
+        <div class="claim" id="claim-address">Address: N/A</div>
+        <div class="claim" id="claim-household-size">Household Size: N/A</div>
+        <div>
+            <button id="apply-housing">Apply for Housing Program</button>
+            <input type="checkbox" id="consent-housing"> Consent to share data
+        </div>
+        <div>
+            <button id="apply-medical-aid">Apply for Medical Aid Program</button>
+            <input type="checkbox" id="consent-medical-aid"> Consent to share data
+        </div>
+        <button id="submit-applications" disabled>Submit Applications</button>
+        <div class="consent-log" id="consent-log">Consent Log: None</div>
+        <div>
+            <button id="revoke-bank">Revoke Bank Data</button>
+            <button id="revoke-tax">Revoke Tax Record Data</button>
+        </div>
+    </div>
+    <script>
+        const sampleData = {
+            name: 'Alex Sample',
+            address: '1234 Elm Street, Springfield, USA',
+            incomeBand: '30,000 - 40,000 USD',
+            householdSize: 3
+        };
+
+        const consentLog = [];
+
+        document.getElementById('connect-bank').addEventListener('click', () => {
+            document.getElementById('claim-income-band').textContent = `Income Band: ${sampleData.incomeBand}`;
+            document.getElementById('claim-address').textContent = `Address: ${sampleData.address}`;
+            document.getElementById('claim-household-size').textContent = `Household Size: ${sampleData.householdSize}`;
+            consentLog.push('Connected to Bank');
+            updateConsentLog();
+        });
+
+        document.getElementById('apply-housing').addEventListener('click', () => {
+            document.getElementById('consent-housing').checked = true;
+            enableSubmit();
+        });
+
+        document.getElementById('apply-medical-aid').addEventListener('click', () => {
+            document.getElementById('consent-medical-aid').checked = true;
+            enableSubmit();
+        });
+
+        document.getElementById('submit-applications').addEventListener('click', () => {
+            if (document.getElementById('consent-housing').checked) {
+                consentLog.push('Applied for Housing Program');
+            }
+            if (document.getElementById('consent-medical-aid').checked) {
+                consentLog.push('Applied for Medical Aid Program');
+            }
+            updateConsentLog();
+        });
+
+        document.getElementById('revoke-bank').addEventListener('click', () => {
+            consentLog.push('Revoked Bank Data');
+            updateConsentLog();
+        });
+
+        document.getElementById('revoke-tax').addEventListener('click', () => {
+            consentLog.push('Revoked Tax Record Data');
+            updateConsentLog();
+        });
+
+        function enableSubmit() {
+            document.getElementById('submit-applications').disabled = false;
+        }
+
+        function updateConsentLog() {
+            const logElement = document.getElementById('consent-log');
+            if (consentLog.length === 0) {
+                logElement.textContent = 'Consent Log: None';
+            } else {
+                logElement.textContent = `Consent Log: ${consentLog.join(', ')}`;
+            }
+        }
+    </script>
+</body>
+</html>

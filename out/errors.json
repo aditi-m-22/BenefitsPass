@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "t": 24.1,
+    "stage": "Browser test",
+    "plain": "The website took too long to show the \"consent log\" text, so the test failed.",
+    "technical": "Step 7 {'action': 'expect_text', 'text': 'consent log'} failed: Page.wait_for_function: Timeout 3000ms exceeded.",
+    "status": "not fixed"
+  },
+  {
+    "id": 2,
+    "t": 37.1,
+    "stage": "Browser test",
+    "plain": "The website took too long to show the expected message about the consent log, so the test failed.",
+    "technical": "Step 7 {'action': 'expect_text', 'text': 'consent log'} failed: Page.wait_for_function: Timeout 3000ms exceeded.",
+    "status": "not fixed"
+  },
+  {
+    "id": 3,
+    "t": 49.7,
+    "stage": "Browser test",
+    "plain": "The program tried to find a specific message on the page but took too long and gave up.",
+    "technical": "Step 7 {'action': 'expect_text', 'text': 'consent log'} failed: Page.wait_for_function: Timeout 3000ms exceeded.",
+    "status": "not fixed"
+  },
+  {
+    "id": 4,
+    "t": 62.8,
+    "stage": "Browser test",
+    "plain": "The webpage took too long to show the expected message about the consent log, so the test failed.",
+    "technical": "Step 7 {'action': 'expect_text', 'text': 'consent log'} failed: Page.wait_for_function: Timeout 3000ms exceeded.",
+    "status": "not fixed"
+  }
+]

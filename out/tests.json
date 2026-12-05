@@ -1,0 +1,30 @@
+[
+  {
+    "action": "click",
+    "selector": "#connect-bank"
+  },
+  {
+    "action": "expect_text",
+    "text": "Simulated data"
+  },
+  {
+    "action": "click",
+    "selector": "#apply-housing"
+  },
+  {
+    "action": "check",
+    "selector": "#consent-housing"
+  },
+  {
+    "action": "click",
+    "selector": "#submit-applications"
+  },
+  {
+    "action": "expect_text",
+    "text": "Simulated data"
+  },
+  {
+    "action": "expect_text",
+    "text": "consent log"
+  }
+]

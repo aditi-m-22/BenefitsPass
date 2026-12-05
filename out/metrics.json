@@ -1,0 +1,11 @@
+{
+  "llm_calls": 7,
+  "fix_attempts": 3,
+  "tests_total": 7,
+  "tests_failed_first_run": 1,
+  "errors_encountered": 4,
+  "errors_fixed": 0,
+  "total_seconds": 68.4,
+  "final_tests_passed": false,
+  "review_issues_found": 8
+}
