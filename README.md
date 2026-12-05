@@ -1,2 +1,2 @@
 # BenefitsPass
-c0mpiled-15 Sanfransokyo Hanckathon
+c0mpiled-15 Sanfransokyo Hackathon
