@@ -106,7 +106,7 @@ Because successful software isn't just generated — it's tested, validated, and
 
 Our Idea for RFS:
 
-Proof of Presence (PoP)
+BenefitsPass
 Rethinking identity through our presence in the real world.
 The Idea
 
@@ -116,7 +116,7 @@ Every day, we leave behind evidence of our existence in the physical world.
 
 We purchase goods, pay taxes, visit hospitals, use public transportation, access public services and interact with businesses. These everyday activities create records that independently establish that an event happened at a particular place and time.
 
-Proof of Presence turns these everyday interactions into a new layer of digital identity.
+BenefitsPass turns these everyday interactions into a new layer of digital identity.
 
 Instead of relying solely on documents or isolated credentials, PoP uses independently verified real-world activity to help establish that someone is consistently the same person over time.
 
@@ -155,7 +155,7 @@ For institutions: A shared way to verify identity across otherwise disconnected 
 For society: A more accessible approach to digital identity that doesn't depend entirely on traditional credentials.
 Privacy by Design
 
-Proof of Presence is not intended to become a system that constantly tracks people.
+BenefitsPass is not intended to become a system that constantly tracks people.
 
 It is designed to verify specific events rather than monitor continuous movement.
 
@@ -167,9 +167,10 @@ The Vision
 
 We already leave behind countless records of our participation in the physical world. What if those records could help us establish a trusted, reusable digital identity?
 
-Proof of Presence imagines a future where identity is not established by a single document or biometric, but supported by a consistent history of independently verified real-world interactions.
+BenefitsPass imagines a future where identity is not established by a single document or biometric, but supported by a consistent history of independently verified real-world interactions.
 
 Your identity is more than what you carry. It's also the presence you leave behind.
 
 ++++++++++++++++===== Benefits Pass ================+++++++++++++++
+
 Verify once. Prove your presence. Access services with confidence.
